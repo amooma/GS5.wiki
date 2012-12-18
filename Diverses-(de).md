@@ -1,4 +1,5 @@
 Hier wird erstmal nur gesammelt und später ausführlich beschrieben und auf die richtigen Seiten verteilt.
+Daher sind es womöglich einfach nur Textabschnitte aus anderen Quellen hier her kopiert und nicht jeder kann sofort damit etwas anfangen.
 
 
 ## Hardening
