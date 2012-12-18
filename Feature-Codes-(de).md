@@ -1,4 +1,4 @@
-Die folgenden Features-Codes lehnen sich an die GSM Feature-Codes an:
+Die in Gemeinschaft benutzen Features-Codes lehnen sich an die GSM Feature-Codes an:
 
 ^%*0%*$: f_li
 ^%*0%*(%d+)#*$: f_li_%1
