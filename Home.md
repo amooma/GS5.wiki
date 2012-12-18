@@ -1,0 +1,1 @@
+Welcome to the GS5 wiki!
