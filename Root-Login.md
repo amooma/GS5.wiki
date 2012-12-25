@@ -5,6 +5,8 @@ Sie können sich über die Konsole oder per SSH mit folgenden Zugangsdaten einlo
 * Benutzer: _gsmaster_ (mit vollen sudo-Rechten)
 * Passwort: _wie auf dem Login-Bildschirm angezeigt_
 
+![Screenshot des Login Screens (Live CD).](https://raw.github.com/wiki/amooma/GS5/screenshots/live-cd-login-screen.png)
+
 ### Nach der lokalen Installation:
 * Benutzer: _gsmaster_ (mit vollen sudo-Rechten)
 * Passwort: _das Passwort, welches Sie während der Installation vergeben haben_
