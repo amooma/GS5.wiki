@@ -1,6 +1,6 @@
 Wir supporten keine ISDN-Karten mehr. Technisch ist es kein Problem eine ISDN-Karte auf einem GS5 Server zum Laufen zu bringen, aber wir halten diesen Weg, als den falschen. Mehr Infos zum Thema ISDN-Karten dazu finden Sie unter [https://github.com/amooma/GS5/wiki/Welche-ISDN-Karte-soll-ich-kaufen%3F](https://github.com/amooma/GS5/wiki/Welche-ISDN-Karte-soll-ich-kaufen%3F).
 
-## Jetzt seid nicht so arrogant! Ich habe nun mal nichts anderes und will GS5 benutzen.
+## Ich habe nun mal nichts anderes und will GS5 benutzen.
 
 Wenn Sie keine Möglichkeit haben sich ein Mediagateway zu kaufen und auf jeden Fall über ISDN ins Festnetz gehen müssen, dann können Sie folgende Wege einschlagen:
 * Fragen Sie auf der [FreeSWITCH Mailingliste](http://lists.freeswitch.org/mailman/listinfo/freeswitch-users), wie man am besten ihre jeweilige ISDN-Karte installieren kann. Es ist kein Problem, aber man muss halt Zeit investieren. 
