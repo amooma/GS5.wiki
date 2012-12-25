@@ -8,4 +8,7 @@ Wenn Sie keine Möglichkeit haben sich ein Mediagateway zu kaufen und auf jeden 
 
 ## Warum gibt es von der AMOOMA und auf der Mailingliste dazu keinen Support?
 
-Es ist ein Fass ohne Boden. Es gibt hunderte von verschiedenen ISDN-Karten. Alle haben andere Macken und Eigenheiten. Für die wirklich guten (z.B. von Sangoma) bekommen Sie auch vom Hersteller support.
+Die Hauptgründe:
+* Es ist ein Fass ohne Boden. Es gibt hunderte von verschiedenen ISDN-Karten. Alle haben andere Macken und Eigenheiten. Für die wirklich guten (z.B. von Sangoma) bekommen Sie auch vom Hersteller support. 
+* Die billigen ISDN-Karten sind qualitativ oft unter aller Sau und es fehlt an den Basics wie Echo-Cancelation.
+* ISDN hat keine Zukunft mehr. Es ist einfach so.
