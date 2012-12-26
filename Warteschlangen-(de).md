@@ -9,7 +9,7 @@ Im Folgenden sind die verschiedenen Einstiegs- und Ausstiegs-Kriterien näher be
 
 #### Verlassen
 - **Nie** - Anrufer bleibt solange in der Warteschlange bis er vermittelt werden kann
-Zeitüberschreitung - Es wird maximal xx Sekunden versucht den Anrufer zu vermitteln.
+- **Zeitüberschreitung** - Es wird maximal xx Sekunden versucht den Anrufer zu vermitteln.
 - **Keine Agenten aktiv** - Es ist kein Agent (mehr) angemeldet.
 - **Keine Agenten verfügbar** - Es sind gerade alle aktiven Agenten im Gespräch.
 - *die beiden Kombinatoriken entsprechend ihrer Einzelbeschreibungen*
