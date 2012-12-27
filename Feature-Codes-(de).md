@@ -1,6 +1,6 @@
 Die in Gemeinschaft benutzen Features-Codes lehnen sich an die GSM Feature-Codes an:
 
-<pre><code>
+```
 ^%*0%*$: f_li
 ^%*0%*(%d+)#*$: f_li_%1
 ^%*0%*(%d+)%*(%d+)#*$: f_lir_%1_%2
@@ -34,4 +34,4 @@ Die in Gemeinschaft benutzen Features-Codes lehnen sich an die GSM Feature-Codes
 ^%*%*67%*(%d+)#$: f_cfb_%1
 ^#67#$: f_cfboff
 ^##67#$: f_cfbdel
-</code></pre>
+```
