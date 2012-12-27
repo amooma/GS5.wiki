@@ -19,16 +19,12 @@ Zur Verdeutlichung geben wir dem SIP-Account in unserem Beispiel noch eine weite
  
 Folgendes Beispiel in routes.ini sorgt nun dafuer, dass die richtige Rufnummer automatisch als Caller-ID fuer das richtige Gateway verwendet wird:
 
-
+```
 [outbound]
-
 ^%+(49%d+)$ , class=gateway, endpoint=gateway_de, +%1
-
 ^%+(%d+)$   , class=gateway, endpoint=gateway_us, +%1
 
-
 [outbound_cid_number]
-
 ^(%+49%d+)$, class=gateway, endpoint=gateway_de, %1
-
 ^(%+1%d+)$ , class=gateway, endpoint=gateway_us, %1
+```
