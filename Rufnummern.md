@@ -1,10 +1,14 @@
 # Rufnummern in Gemeinschaft 5
 
-Gemeinschaft 5 erlaubt es einem Ziel (SIP-Account, Konferenzraum, Fax, etc.) beliebig viele Rufnummern zuzuteilen.
-Dies fuehrt zu dem kompletten Verzicht auf das Konzept von Durchwahlen, wie sie z.B. noch in der Version 3 ueblicher weise verwendet wurden.
-GS5 ist weiterhin darauf ausgelegt e164 Rufnummern mit einem vorangestellten Pluszeichen zu verwenden (z.B. +17725550100).
+Gemeinschaft 5 erlaubt es einem Ziel (SIP-Account, Konferenzraum, Fax, etc.) beliebig viele Rufnummern zuzuteilen. Dies fuehrt zu dem kompletten Verzicht auf das Konzept von Durchwahlen, wie sie z.B. noch in der Version 3 ueblicher weise verwendet wurden. GS5 ist darauf ausgelegt e164 Rufnummern mit einem vorangestellten Pluszeichen zu verwenden (z.B. +17725550100).
 
-Ein angeschlossenes Gateway sollte daher die Rufnummern wie auch die Caller-ID Nummer in diesem Format uebergeben und erwarten. Sollte dies nicht moeglich sein, koennen entsprechende Anpassungen auch in routes.ini vorgenommen werden.
+# Beispiel
+
+Wenn ein SIP-Account über die Rufnummer 030-12345-67 von aussen und der 67 von intern erreichbar sein soll, dann muss die Nummer +49301234567 und 67 als zugeordnete Nummer eingetragen werden.
+
+# Gatway
+
+Ein angeschlossenes Gateway muss daher die Rufnummern wie auch die Caller-ID Nummer in diesem Format übergeben und erwarten (also entweder 67 oder +49301234567). Sollte dies nicht möglich sein, können entsprechende Anpassungen auch in routes.ini vorgenommen werden.
 
 Ein SIP-Account wird in den meisten Faellen daher mindestens zwei Rufnummern zugrordnet haben:
 (z.B. 100, +49301234100).
@@ -27,4 +31,3 @@ Folgendes Beispiel in routes.ini sorgt nun dafuer, dass die richtige Rufnummer a
 ^(%+49%d+)$, class=gateway, endpoint=gateway_de, %1
 
 ^(%+1%d+)$ , class=gateway, endpoint=gateway_us, %1
-
