@@ -8,7 +8,7 @@ Das ist jedoch nichts für Neulinge oder für eine einfache Plug-and-Play Instal
 Allerdings ist jeder dazu eingeladen sich an der Weiterentwicklung von Gemeinschaft selbst als auch an der Installations-CD zu beteiligen.
 
 Weitere Informationen zur _Gemeinschaft Build Environment_ gibt es hier:
-https://github.com/GS5-build/GBE
+https://github.com/amooma/GBE
 
 Insbesondere der Developer Guide dürfte dabei interessant für einen ersten organisatorischen Einstieg sein:
-https://github.com/GS5-build/GBE/wiki/GBE-Developers-Guide
+https://github.com/amooma/GBE/wiki/GBE-Developers-Guide
