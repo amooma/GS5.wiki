@@ -10,7 +10,7 @@ Wenn ein SIP-Account über die Rufnummer 030-12345-67 von aussen und der 67 von 
 
 # Gateway
 
-Ein angeschlossenes Gateway muss daher die Rufnummern wie auch die Caller-ID Nummer in diesem Format übergeben und erwarten (also entweder 67 oder +49301234567). Sollte dies nicht möglich sein, können entsprechende Anpassungen auch in der Datei routes.ini vorgenommen werden.
+Ein angeschlossenes (Media)-Gateway muss daher die Rufnummern wie auch die Caller-ID Nummer in diesem Format übergeben und erwarten (also entweder 67 oder +49301234567). Sollte dies nicht möglich sein, können entsprechende Anpassungen auch in der Datei routes.ini vorgenommen werden.
 
 Ein SIP-Account wird in den meisten Fällen daher mindestens zwei Rufnummern zugrordnet haben:
 (z.B. 100, +49301234100). Das Gateway wird den Account unter der +49301234100 erreichen, die Kollegen im Haus meist über die 100.
