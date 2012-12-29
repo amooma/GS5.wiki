@@ -26,7 +26,8 @@ extension = +4930123456
 ```
 
 ##routes.ini:
-
+Der komplette Pfad:
+/opt/GS5/misc/freeswitch/scripts/ini/routes.ini
 ```
 [outbound]
 ^%+49(%d+)$               , class=gateway, endpoint=sipgate_1234567, 0%1
