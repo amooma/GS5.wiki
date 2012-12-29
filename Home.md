@@ -13,8 +13,8 @@
 [[Welche ISDN Karte soll ich kaufen?]]<br>
 [[Wie konfiguriere ich eine ISDN Karte unter GS 5?]]<br>
 ### [[6. Huntgroups und Warteschleifen]]
-[[Hunt groups (en)]]<br>
-[[Warteschlangen (de)]]<br>
+[[Hunt groups]]<br>
+[[Warteschlangen]]<br>
 ### [[7. Diverses]]
 [[FAQ]]<br>
 [[Informationen zum ISO Image Buildsystem]]<br>
