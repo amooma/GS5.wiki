@@ -1,24 +1,31 @@
-### [[1. Installation]]
-[[Installationsbeschreibung]]<br>
-[[Root Login]]<br>
-### [[2. Telefone]]
-[[Provisioning konfigurieren]]<br>
-[[Telefon Firmware Version]]<br>
-### [[4. Routing]]
-[[Feature Codes]]<br>
-[[Gateway Konfiguration]]<br>
-[[Routing]]<br>
-[[Rufnummern]]<br>
-### [[5. ISDN und Analog]]
-[[Welche ISDN Karte soll ich kaufen?]]<br>
-[[Wie konfiguriere ich eine ISDN Karte unter GS 5?]]<br>
-### [[6. Huntgroups und Warteschleifen]]
-[[Hunt groups]]<br>
-[[Warteschlangen]]<br>
-### [[7. Diverses]]
-[[FAQ]]<br>
-[[Informationen zum ISO Image Buildsystem]]<br>
-### [[screenshots]]
-[[boot screen.png]]<br>
-[[live cd login screen.png]]<br>
-[[rufnummern beispiel.png]]<br>
+
+### [[☰|1. Installation]] 1. Installation 
+0. [[Installationsbeschreibung|Installationsbeschreibung]]
+0. [[Root Login|Root Login]]
+
+### [[☰|2. Telefone]] 2. Telefone 
+0. [[Provisioning konfigurieren|Provisioning konfigurieren]]
+0. [[Telefon Firmware Version|Telefon Firmware Version]]
+
+### [[☰|4. Routing]] 4. Routing 
+0. [[Feature Codes|Feature Codes]]
+0. [[Gateway Konfiguration|Gateway Konfiguration]]
+0. [[Routing|Routing]]
+0. [[Rufnummern|Rufnummern]]
+
+### [[☰|5. ISDN und Analog]] 5. ISDN und Analog 
+0. [[Welche ISDN Karte soll ich kaufen?|Welche ISDN Karte soll ich kaufen?]]
+0. [[Wie konfiguriere ich eine ISDN Karte unter GS 5?|Wie konfiguriere ich eine ISDN Karte unter GS 5?]]
+
+### [[☰|6. Huntgroups und Warteschleifen]] 6. Huntgroups und Warteschleifen 
+0. [[Hunt groups|Hunt groups]]
+0. [[Warteschlangen|Warteschlangen]]
+
+### [[☰|7. Diverses]] 7. Diverses 
+0. [[FAQ|FAQ]]
+0. [[Informationen zum ISO Image Buildsystem|Informationen zum ISO Image Buildsystem]]
+
+### [[☰|screenshots]] screenshots 
+0. [[boot screen.png|boot screen.png]]
+0. [[live cd login screen.png|live cd login screen.png]]
+0. [[rufnummern beispiel.png|rufnummern beispiel.png]]

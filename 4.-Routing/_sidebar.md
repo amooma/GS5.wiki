@@ -1,5 +1,7 @@
-### [[4. Routing]]
-[[Feature Codes]]<br>
-[[Gateway Konfiguration]]<br>
-[[Routing]]<br>
-[[Rufnummern]]<br>
+
+### [[☰|4. Routing]] 4. Routing 
+---
+0. [[Feature Codes|Feature Codes]]
+0. [[Gateway Konfiguration|Gateway Konfiguration]]
+0. [[Routing|Routing]]
+0. [[Rufnummern|Rufnummern]]
