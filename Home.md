@@ -5,8 +5,8 @@
 [[Provisioning konfigurieren]]<br>
 [[Telefon Firmware Version]]<br>
 ### [[4. Routing]]
-[[Example gateway configuration]]<br>
 [[Feature Codes]]<br>
+[[Gateway Konfiguration]]<br>
 [[Routing]]<br>
 [[Rufnummern]]<br>
 ### [[5. ISDN und Analog]]
