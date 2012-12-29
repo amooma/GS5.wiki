@@ -1,2 +1,2 @@
-### [[1._Installation]]
+### [[1. Installation]]
 [[Installationsbeschreibung]]<br>

@@ -1,3 +1,3 @@
-### [[3._Telefone]]
+### [[3. Telefone]]
 [[Provisioning konfigurieren]]<br>
 [[Telefon Firmware Version]]<br>
