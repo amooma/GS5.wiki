@@ -3,7 +3,7 @@ Für eine einfache Installation werden fertige ISO Dateien angeboten.
 Diese können ganz einfach auf eine CD gebrannt werden oder bei einer virtuellen Maschine (z.B. VMware) direkt in das dortige CD-Laufwerk eingelegt werden.
 
 ## Woher bekomme ich die ISO Datei?
-Siehe http://amooma.de/gemeinschaft/
+Siehe http://amooma.de/gemeinschaft/gs5
 
 ## Ich habe kein CD-Laufwerk mehr, wie installiere ich Gemeinschaft über einen USB-Stick?
 Die ISO Datei ist als sogenanntes Hybrid-Image erstellt und kann auch zum Starten von einem USB-Stick verwendet werden.
