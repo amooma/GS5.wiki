@@ -9,4 +9,4 @@ Damit ein Telefon von Gemeinschaft automatisch provisioniert wird, muss es sich 
  * dnsmasq neu starten mittels `/etc/init.d/dnsmasq restart`
  * in Gemeinschaft über die Weboberfläche registrierte Telefone erhalten nun per DHCP neben der IP-Adresse auch die Information wie sie ihre Konfiguration von Gemeinschaft laden können
 
-3. Den eigenen und bereits vorhandenen DHCP-Server benutzen. Bitte lesen Sie dazu die Dokumentation Ihres DHCP-Servers und übertragen Sie die notwendigen Werte aus Punkt 2.
+3. Den bereits vorhandenen DHCP-Server benutzen. Bitte lesen Sie dazu die Dokumentation Ihres DHCP-Servers und übertragen Sie die notwendigen Werte aus Punkt 2.
