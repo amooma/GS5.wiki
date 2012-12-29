@@ -1,5 +1,5 @@
 ### [[4. Routing]]
 [[Example gateway configuration]]<br>
-[[Feature Codes (de)]]<br>
+[[Feature Codes]]<br>
 [[Routing]]<br>
 [[Rufnummern]]<br>

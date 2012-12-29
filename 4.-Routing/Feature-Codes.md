@@ -1,4 +1,4 @@
-Die in Gemeinschaft benutzen Features-Codes lehnen sich an die GSM Feature-Codes an:
+Mit Feature-Codes können Sie am Telefon Befehle an die Telefonanlage absetzen. Die in Gemeinschaft benutzen Features-Codes lehnen sich an die GSM Feature-Codes an:
 
 ```
 ^%*0%*$: f_li

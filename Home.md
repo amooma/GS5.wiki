@@ -6,7 +6,7 @@
 [[Telefon Firmware Version]]<br>
 ### [[4. Routing]]
 [[Example gateway configuration]]<br>
-[[Feature Codes (de)]]<br>
+[[Feature Codes]]<br>
 [[Routing]]<br>
 [[Rufnummern]]<br>
 ### [[5. ISDN und Analog]]
