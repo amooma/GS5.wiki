@@ -10,3 +10,8 @@ Sie können sich über die Konsole oder per SSH mit folgenden Zugangsdaten einlo
 ### Nach der lokalen Installation:
 * Benutzer: _gsmaster_ (mit vollen [sudo-Rechten](http://de.wikipedia.org/wiki/Sudo))
 * Passwort: _das Passwort, welches Sie während der Installation vergeben haben_
+
+### Was ist sudo?
+Wenn Sie noch nie mit sudo gearbeitet haben, dann empfehlen wir die Lektüre von http://de.wikipedia.org/wiki/Sudo
+
+Der User _gsmaster_ bekommt durch Eingabe von _sudo bash_ eine Root-Shell.
