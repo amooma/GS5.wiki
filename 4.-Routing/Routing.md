@@ -1,6 +1,6 @@
-
 ### Prerouting
-Every time a number is dialed on a phone registered to Gemeinschaft 5 it is matched against the **prerouting** table.
+Every time a number is dialed on a phone registered to Gemeinschaft 5 it is matched against the **prerouting** table which is defined in /opt/GS5/misc/freeswitch/scripts/ini/routing.ini
+
 It is the right place to define star codes and to convert the phone number into the desired format.
 
 A prerouting line consist of two strings separated by a comma:  [pattern](http://www.lua.org/pil/20.2.html) **,** replacement
