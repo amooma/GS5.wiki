@@ -1,9 +1,26 @@
-Für den Anfänger sind folgende Seiten am wichtigsten:
-
-- [Installationsbeschreibung](https://github.com/amooma/GS5/wiki/Installationsbeschreibung)
-- [Provisioning konfigurieren](https://github.com/amooma/GS5/wiki/Provisioning-konfigurieren)
-
-Bitte beachten Sie vor der Installation von Gemeinschaft, das Ihre Telefone alle die [korrekte Firmware](https://github.com/amooma/GS5/wiki/Telefon-Firmware-Version) benutzen.
-
-- [FAQ zu GS5](https://github.com/amooma/GS5/wiki/FAQ)
-- [Liste aller Wiki-Seite für GS5.](https://github.com/amooma/GS5/wiki/_pages)
+### [[Diverses]]
+[[Diverses]]<br>
+[[FAQ]]<br>
+[[Feature Codes (de)]]<br>
+[[Informationen zum ISO Image Buildsystem]]<br>
+[[Rufnummern]]<br>
+### [[Huntgroups_und_Warteschleifen]]
+[[Hunt groups (en)]]<br>
+[[Warteschlangen (de)]]<br>
+### [[ISDN]]
+[[Welche ISDN Karte soll ich kaufen?]]<br>
+[[Wie konfiguriere ich eine ISDN Karte unter GS 5?]]<br>
+### [[Installation]]
+[[Installationsbeschreibung]]<br>
+### [[Login]]
+[[Root Login]]<br>
+### [[SIP Provider]]
+[[Example gateway configuration]]<br>
+[[Routing]]<br>
+### [[Telefone]]
+[[Provisioning konfigurieren]]<br>
+[[Telefon Firmware Version]]<br>
+### [[screenshots]]
+[[boot screen.png]]<br>
+[[live cd login screen.png]]<br>
+[[rufnummern beispiel.png]]<br>
