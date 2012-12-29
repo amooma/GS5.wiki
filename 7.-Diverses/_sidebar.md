@@ -1,5 +1,4 @@
-### [[8. Diverses]]
+### [[7. Diverses]]
 [[FAQ]]<br>
 [[Feature Codes (de)]]<br>
 [[Informationen zum ISO Image Buildsystem]]<br>
-[[Rufnummern]]<br>

@@ -1,3 +1,3 @@
-### [[7. Huntgroups und Warteschleifen]]
+### [[6. Huntgroups und Warteschleifen]]
 [[Hunt groups (en)]]<br>
 [[Warteschlangen (de)]]<br>

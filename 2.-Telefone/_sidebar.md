@@ -1,3 +1,4 @@
-### [[3. Telefone]]
+### [[2. Telefone]]
 [[Provisioning konfigurieren]]<br>
+[[Rufnummern]]<br>
 [[Telefon Firmware Version]]<br>
