@@ -24,8 +24,3 @@
 ### [[☰|7. Diverses]] 7. Diverses 
 0. [[FAQ|FAQ]]
 0. [[Informationen zum ISO Image Buildsystem|Informationen zum ISO Image Buildsystem]]
-
-### [[☰|screenshots]] screenshots 
-0. [[boot screen.png|boot screen.png]]
-0. [[live cd login screen.png|live cd login screen.png]]
-0. [[rufnummern beispiel.png|rufnummern beispiel.png]]

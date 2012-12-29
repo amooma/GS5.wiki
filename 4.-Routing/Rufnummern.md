@@ -6,7 +6,7 @@ Gemeinschaft 5 erlaubt es einem Ziel (SIP-Account, Konferenzraum, Fax, etc.) bel
 
 Wenn ein SIP-Account über die Rufnummer 030-12345-67 von aussen und der 67 von intern erreichbar sein soll, dann muss die Nummer +49301234567 und 67 als zugeordnete Nummer eingetragen werden.
 
-![Rufnummernbeispiel](https://raw.github.com/wiki/amooma/GS5/screenshots/rufnummern-beispiel.png)
+![Rufnummernbeispiel](https://raw.github.com/wiki/amooma/GS5/assets/screenshots/rufnummern-beispiel.png)
 
 # Gateway
 
