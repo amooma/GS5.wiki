@@ -1,4 +1,3 @@
-
 ### [[☰|7. Diverses]] 7. Diverses 
 ---
 0. [[FAQ|FAQ]]
