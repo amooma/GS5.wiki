@@ -1,6 +1,7 @@
 # Least cost routing über verschiedene Gateways
 
-/opt/GS5/misc/freeswitch/scripts/ini/routes.ini :
+Wenn Sie verschiedene Gateways haben und Gespräche anhand der Zielrufnummern routen möchten, so geht das mit Einträgen in der
+/opt/GS5/misc/freeswitch/scripts/ini/routes.ini
 
 ```
 [outbound]
