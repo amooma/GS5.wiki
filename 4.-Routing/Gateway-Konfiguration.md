@@ -28,6 +28,20 @@ register = true
 extension = +4930123456
 ```
 
+### berofix Gateway:
+
+```
+[gateway1]
+profile = gemeinschaft
+name = gateway1
+realm = gemeinschaft
+extension = {sip_to_user}
+proxy = IP.Adresse.der.berofix 
+expire-seconds = 600
+register = false
+caller-id-in-from = true
+```
+
 ##routes.ini:
 /opt/GS5/misc/freeswitch/scripts/ini/routes.ini
 ```
