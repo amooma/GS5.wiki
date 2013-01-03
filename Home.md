@@ -10,21 +10,12 @@
     0. [[Probleme-beim-Reset-von-Snom-Telefonen|Probleme-beim-Reset-von-Snom-Telefonen]]
 
 ### [[☰|4.-Routing]] 4. Routing
-0. [[Feature-Codes|Feature-Codes]]
-0. [[Gateway-Konfiguration|Gateway-Konfiguration]]
-0. [[Least-cost-routing|Least-cost-routing]]
-0. [[Routing|Routing]]
-0. [[Rufnummern|Rufnummern]]
-
-### [[☰|5.-ISDN-und-Analog]] 5. ISDN-und-Analog
-0. [[Welche-ISDN-Karte-soll-ich-kaufen|Welche-ISDN-Karte-soll-ich-kaufen]]
-0. [[Wie-konfiguriere-ich-eine-ISDN-Karte-unter-GS-5|Wie-konfiguriere-ich-eine-ISDN-Karte-unter-GS-5]]
-
-### [[☰|6.-Huntgroups-und-Warteschleifen]] 6. Huntgroups-und-Warteschleifen
-0. [[Hunt-groups|Hunt-groups]]
-0. [[Warteschlangen|Warteschlangen]]
-
-### [[☰|7.-Diverses]] 7. Diverses
-0. [[FAQ|FAQ]]
-0. [[Informationen-zum-ISO-Image-Buildsystem|Informationen-zum-ISO-Image-Buildsystem]]
-0. [[rake-und-rails-im-System-benutzen|rake-und-rails-im-System-benutzen]]
+0. [[Rufnummern|1.-Rufnummern]]
+0. [[Routing-Grundlagen|2.-Routing-Grundlagen]]
+0. [[Feature-Codes|3.-Feature-Codes]]
+0. [[Least-cost-routing|3.-Least-cost-routing]]
+0. [[Prerouting|4.-Prerouting]]
+0. [[SIP-Provider|5.-SIP-Provider]]
+    0. [[Sipgate|1.-Sipgate]]
+0. [[Mediagateways|6.-Mediagateways]]
+    0. [[Berofix|1.-Berofix]]
