@@ -1,37 +1,43 @@
 Mit Feature-Codes können Sie am Telefon Befehle an die Telefonanlage absetzen. Die in Gemeinschaft benutzen Features-Codes lehnen sich an die GSM Feature-Codes an:
 
 ```
-^%*0%*$: f_li
-^%*0%*(%d+)#*$: f_li_%1
-^%*0%*(%d+)%*(%d+)#*$: f_lir_%1_%2
-^%*30#$: f_clipon
-^#30#$: f_clipoff
-^%*31#(%d+)$: f_dcliroff_%1
-^#31#(%d+)$: f_dcliron_%1
-^%*43#$: f_cwaon
-^#43#$: f_cwaoff
-^#002#$: f_cfoff
-^##002#$: f_cfdel
-^%*21#$: f_cfu
-^%*21%*(%d+)#$: f_cfu_%1
-^%*%*21%*(%d+)#$: f_cfu_%1
-^#21#$: f_cfuoff
-^##21#$: f_cfudel
-^%*61#$: f_cfn
-^%*61%*(%d+)#$: f_cfn_%1
-^%*%*61%*(%d+)#$: f_cfn_%1
-^%*61%*(%d+)%*(%d+)#$: f_cfn_%1_%2
-^%*%*61%*(%d+)%*(%d+)#$: f_cfn_%1_%2
-^#61#$: f_cfnoff
-^##61#$: f_cfndel
-^%*62#$: f_cfo
-^%*62%*(%d+)#$: f_cfo_%1
-^%*%*62%*(%d+)#$: f_cfo_%1
-^#62#$: f_cfooff
-^##62#$: f_cfodel
-^%*67#$: f_cfb
-^%*67%*(%d+)#$: f_cfb_%1
-^%*%*67%*(%d+)#$: f_cfb_%1
-^#67#$: f_cfboff
-^##67#$: f_cfbdel
+^%*0%*$                 , f-li
+^%*0%*(%d+)#*$          , f-li-%1
+^%*0%*(%d+)%*(%d+)#*$   , f-li-%1-%2
+^#0#$                   , f-lo
+^%*30#$                 , f-clipon
+^#30#$                  , f-clipoff
+^%*31#(%d+)$            , f-dclirof, f-%1
+^#31#(%d+)$             , f-dcliron-%1
+^%*43#$                 , f-cwaon
+^#43#$                  , f-cwaoff
+^#002#$                 , f-cfoff
+^##002#$                , f-cfdel
+^%*21#$                 , f-cfu
+^%*21%*(%d+)#$          , f-cfu-%1
+^%*%*21%*(%d+)#$        , f-cfu-%1
+^#21#$                  , f-cfuoff
+^##21#$                 , f-cfudel
+^%*61#$                 , f-cfn
+^%*61%*(%d+)#$          , f-cfn-%1
+^%*%*61%*(%d+)#$        , f-cfn-%1
+^%*61%*(%d+)%*(%d+)#$   , f-cfn-%1-%2
+^%*%*61%*(%d+)%*(%d+)#$ , f-cfn-%1-%2
+^#61#$                  , f-cfnoff
+^##61#$                 , f-cfndel
+^%*62#$                 , f-cfo
+^%*62%*(%d+)#$          , f-cfo-%1
+^%*%*62%*(%d+)#$        , f-cfo-%1
+^#62#$                  , f-cfooff
+^##62#$                 , f-cfodel
+^%*67#$                 , f-cfb
+^%*67%*(%d+)#$          , f-cfb-%1
+^%*%*67%*(%d+)#$        , f-cfb-%1
+^#67#$                  , f-cfboff
+^##67#$                 , f-cfbdel
+^%*98$                  , f-vmcheck
+^%*98#$                 , f-vmcheck
+^%*98%*(%d+)#$          , f-vmcheck-%1
+^%*1337%*1%*1#$         , f-loaon
+^%*1337%*1%*0#$         , f-loaoff
 ```
