@@ -32,7 +32,7 @@ caller-id-in-from = true
 
 [outbound]
 ^%+49(%d+)$             , class=gateway, endpoint=gateway1, 0%1
-^([1-9]%d+)$            , class=gateway, endpoint=gateway1, %1
+^%+(%d+)$               , class=gateway, endpoint=gateway1, 00%1
 
 [inbound]
 ; die angerufene Nummer kommt von der Berofix ohne Landes- oder Ortsnetzvorwahl, also kann für
