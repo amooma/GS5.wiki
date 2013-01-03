@@ -4,10 +4,10 @@
 0. [[Root-Login|Root-Login]]
 
 ### [[☰|2.-Telefone]] 2. Telefone
-0. [[Provisioning-konfigurieren|Provisioning-konfigurieren]]
+0. [[Telefon-Firmware-Version|1.-Telefon-Firmware-Version]]
+0. [[Provisioning-konfigurieren|2.-Provisioning-konfigurieren]]
 0. [[Snom|Snom]]
     0. [[Probleme-beim-Reset-von-Snom-Telefonen|Probleme-beim-Reset-von-Snom-Telefonen]]
-0. [[Telefon-Firmware-Version|Telefon-Firmware-Version]]
 
 ### [[☰|4.-Routing]] 4. Routing
 0. [[Feature-Codes|Feature-Codes]]
