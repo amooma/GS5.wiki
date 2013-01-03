@@ -1,6 +1,6 @@
 ## gateways.ini
 
-Die Date /opt/GS5/misc/freeswitch/scripts/ini/gateways.ini enthält die Konfiguration mit der Sie Ihre Telefonanlage z.B. mit einem externen SIP-Provider anschliessen können. Die Datei muss von Ihnen manuell angelegt werden. Nach einer Änderung müssen Sie FreeSWITCH mit _sudo /etc/init.d/freeswitch reload_ reloaden. 
+Die Datei /opt/GS5/misc/freeswitch/scripts/ini/gateways.ini enthält die Konfiguration mit der Sie Ihre Telefonanlage z.B. mit einem externen SIP-Provider anschliessen können. Die Datei muss von Ihnen manuell angelegt werden. Nach einer Änderung müssen Sie FreeSWITCH mit _sudo /etc/init.d/freeswitch reload_ reloaden. 
 
 ### sipgate.com
 
@@ -30,17 +30,7 @@ extension = +4930123456
 
 ### berofix Gateway:
 
-```
-[gateway1]
-profile = gemeinschaft
-name = gateway1
-realm = gemeinschaft
-extension = {sip_to_user}
-proxy = IP.Adresse.der.berofix 
-expire-seconds = 600
-register = false
-caller-id-in-from = true
-```
+Siehe hier: [Berofix-Gateway und Routing](https://github.com/amooma/GS5/wiki/Berofix-Gateway-und-Routing)
 
 ##routes.ini:
 /opt/GS5/misc/freeswitch/scripts/ini/routes.ini
