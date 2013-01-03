@@ -19,3 +19,16 @@
     0. [[Sipgate|1.-Sipgate]]
 0. [[Mediagateways|6.-Mediagateways]]
     0. [[Berofix|1.-Berofix]]
+
+### [[☰|5.-ISDN-und-Analog]] 5. ISDN-und-Analog
+0. [[Welche-ISDN-Karte-soll-ich-kaufen|Welche-ISDN-Karte-soll-ich-kaufen]]
+0. [[Wie-konfiguriere-ich-eine-ISDN-Karte-unter-GS-5|Wie-konfiguriere-ich-eine-ISDN-Karte-unter-GS-5]]
+
+### [[☰|6.-Huntgroups-und-Warteschleifen]] 6. Huntgroups-und-Warteschleifen
+0. [[Hunt-groups|Hunt-groups]]
+0. [[Warteschlangen|Warteschlangen]]
+
+### [[☰|7.-Diverses]] 7. Diverses
+0. [[FAQ|FAQ]]
+0. [[Informationen-zum-ISO-Image-Buildsystem|Informationen-zum-ISO-Image-Buildsystem]]
+0. [[rake-und-rails-im-System-benutzen|rake-und-rails-im-System-benutzen]]
