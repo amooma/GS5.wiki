@@ -1,4 +1,3 @@
-
 ### [[☰|2.-Telefone]] 2. Telefone
 ---
 0. [[Telefon-Firmware-Version|1.-Telefon-Firmware-Version]]
