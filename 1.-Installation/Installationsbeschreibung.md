@@ -15,6 +15,11 @@ http://en.opensuse.org/SDB:Live_USB_stick
 Hier ist eine kurze Schritt-für-Schritt Anleitung, der Sie folgen können:
 
 ### Für Mac Benutzer
+Sie können es zunächst mit diesem kostenfreien Tool versuchen:
+http://alltheware.wordpress.com/2012/12/11/easiest-way-sd-card-setup/
+(die ISO-Datei muss dabei vorher ggf. so umbenannt werden, dass sie auf *.img* endet)
+
+Alternativ:
 1. Öffnen Sie ein Terminal Fenster (-> z.B. über Spotlight durch Eingabe von "Terminal").
 2. Finden Sie heraus, wie Ihr USB-Stick im System angesprochen wird (sog. IDENTIFIER):
 
