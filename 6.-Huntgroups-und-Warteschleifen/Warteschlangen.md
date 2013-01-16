@@ -12,4 +12,4 @@ Im Folgenden sind die verschiedenen Einstiegs- und Ausstiegs-Kriterien näher be
 - **Zeitüberschreitung** - Es wird maximal xx Sekunden versucht den Anrufer zu vermitteln.
 - **Keine Agenten aktiv** - Es ist kein Agent (mehr) angemeldet.
 - **Keine Agenten verfügbar** - Es sind gerade alle aktiven Agenten im Gespräch.
-- *die beiden Kombinatoriken entsprechend ihrer Einzelbeschreibungen*
+- *die beiden Kombinatoriken entsprechend ihrer Einzelbeschreibung*
