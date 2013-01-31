@@ -43,3 +43,6 @@ extension = +15551234567
 
 ### Eingehende Route
 ![Inbound Sipgate](http://65.23.153.46/gemeinschaft/gs51_inbound_sipgate.png)
+
+### Ausgehende Route
+![Outbound Sipgate](http://65.23.153.46/gemeinschaft/gs51_outbound_sipgate.png)
