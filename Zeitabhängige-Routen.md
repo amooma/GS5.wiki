@@ -1,4 +1,6 @@
 # Zeitabhängige Routen
+
+## Gemeinschaft 5.0
 ```
 [outbound]
 ; 2200-2359 Uhr
@@ -12,3 +14,7 @@
 ^%+49301234567$ , time=^0[8] , f-vmleave-+49301234567
 ```
 Datum: **YYMMDDW** (W: 0=Sonntag..6=Samstag), Zeit: **HHMMSS** 
+
+## Gemeinschaft 5.1
+![Inbound Time](http://65.23.153.46/gemeinschaft/gs51_inbound_time_sipgate.png)
+Datum: **YYMMDDW** (W: 0=Sonntag..6=Samstag), Zeit: **HHMMSS**
