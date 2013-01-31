@@ -1,3 +1,5 @@
+# Gemeinschaft 5.0
+
 Die Datei /opt/GS5/misc/freeswitch/scripts/ini/gateways.ini enthält die Konfiguration mit der Sie Ihre Telefonanlage z.B. mit einem externen SIP-Provider anschliessen können. Die Datei muss von Ihnen manuell angelegt werden. Nach einer Änderung müssen Sie FreeSWITCH mit _sudo /etc/init.d/freeswitch reload_ reloaden. 
 
 ### sipgate.de:
@@ -33,3 +35,7 @@ extension = +15551234567
 ^%+49(%d+)$               , class=gateway, endpoint=sipgate_1234567, 0%1
 ^%+(%d+)$                 , class=gateway, endpoint=sipgate_1234567, 00%1
 ```
+
+# Gemeinschaft 5.1
+
+![Gateway Sipgate](http://65.23.153.46/gemeinschaft/gs51_gw_sipgate.png)
