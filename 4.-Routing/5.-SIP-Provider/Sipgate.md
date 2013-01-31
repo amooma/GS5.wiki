@@ -38,4 +38,8 @@ extension = +15551234567
 
 # Gemeinschaft 5.1
 
+### Gateway Konfiguration
 ![Gateway Sipgate](http://65.23.153.46/gemeinschaft/gs51_gw_sipgate.png)
+
+### Eingehende Route
+![Inbound Sipgate](http://65.23.153.46/gemeinschaft/gs51_inbound_sipgate.png)
