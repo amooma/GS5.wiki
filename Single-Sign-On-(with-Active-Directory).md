@@ -4,6 +4,7 @@
  aptitude install libapache2-mod-auth-ntlm-winbind krb5-user
 
 3. Stop firewall
+
  service shorewall stop
  update-rc.d -f remove shorewall
 
@@ -23,6 +24,7 @@
         winbind refresh tickets = yes
 
 5. Check kerberos
-> kinit Administrator
+
+ kinit Administrator
 
 ...to be continued
