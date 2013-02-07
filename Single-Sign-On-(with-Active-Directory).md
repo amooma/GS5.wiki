@@ -5,6 +5,7 @@
 
 3. Stop firewall
 > service shorewall stop
+
 > update-rc.d -f remove shorewall
 
 4. Configure krb5 and samba to fit into your environment
@@ -25,4 +26,4 @@
 5. Check kerberos
 > kinit Administrator
 
-...
+...to be continued
