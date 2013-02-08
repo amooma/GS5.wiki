@@ -1,3 +1,5 @@
+You need a GS 5.1 installation! Version 5.0 and earlier doesn't support this functionality!
+
 1. Set variable **SingleSignOnEnvUserNameKey** to type **string** and value **REMOTE_USER**. (REMOTE_USER is the environment variable which is set by apache on successfull authentication)
 
 2. Install **libapache2-mod-auth-ntlm-winbind** and **krb5-user**:
