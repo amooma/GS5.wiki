@@ -4,7 +4,7 @@ You need a GS 5.1 installation! Version 5.0 and earlier doesn't support this fun
 
 2. Install **libapache2-mod-auth-ntlm-winbind** and **krb5-user**:
 
-        #aptitude install libapache2-mod-auth-ntlm-winbind krb5-user
+        #aptitude install libapache2-mod-auth-ntlm-winbind krb5-user samba-common-bin
 
 3. Stop firewall
 
