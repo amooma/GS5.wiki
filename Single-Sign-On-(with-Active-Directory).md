@@ -2,12 +2,12 @@
 
 2. Install **libapache2-mod-auth-ntlm-winbind** and **krb5-user**:
 
-        aptitude install libapache2-mod-auth-ntlm-winbind krb5-user
+        #aptitude install libapache2-mod-auth-ntlm-winbind krb5-user
 
 3. Stop firewall
 
-        service shorewall stop
-        update-rc.d -f remove shorewall
+        #service shorewall stop
+        #update-rc.d -f remove shorewall
 
 4. Configure krb5 and samba to fit into your environment
 
@@ -26,6 +26,68 @@
 
 5. Check kerberos
 
-         kinit Administrator
+         #kinit Administrator
 
-...to be continued
+         #klist
+         Ticket cache: FILE:/tmp/krb5cc_0
+         Default principal: Administrator@YOUR.REALM
+        
+         Valid starting    Expires           Service principal
+         08/02/2013 09:15  08/02/2013 19:16  krbtgt/YOUR.REALM@YOUR.REALM
+                  renew until 09/02/2013 09:15
+
+   If your see an output like above your kerberos setup is working.
+
+6. Join to the Windows domain
+
+         #net ads join -U Administrator
+
+         #service winbind restart
+
+         #wbinfo -u
+         YOURWINDOWSDOMAIN+user1
+         YOURWINDOWSDOMAIN+user2
+         YOURWINDOWSDOMAIN+user3
+
+   If you see an output like above your winbind (samba) setup is working.
+
+7. Create a domain user for GS5
+   Set User-Name to **YOURDOMAIN+yourwindowsusername**. Add this user to the **Admins** group.
+
+8. Add apache user to winbind group
+          #adduser www-run winbindd_priv
+
+9. Configure apache to do the authentication
+
+         #a2enmod auth_ntlm_winbind
+
+  /etc/apache2/sites-enabled/gemeinschaft:
+
+         <Directory /opt/gemeinschaft/public>
+                AllowOverride all
+                Options -MultiViews
+                Options FollowSymLinks
+
+                ### AD auth ###
+                AuthName "NTLM Authentication"
+                NTLMAuth on
+                NTLMAuthHelper "/usr/bin/ntlm_auth --helper-protocol=squid-2.5-ntlmssp"
+                NTLMBasicAuthoritative on
+                AuthType NTLM
+                require valid-user
+
+                Order Allow,Deny
+                Allow from 10.0.0.0/8    #phones do not do ntlm auth
+                Deny from 172.16.0.0/16   #workstations do ntlm auth
+                Allow from All
+                Satisfy any
+                ### AD auth ###
+        </Directory>
+
+10. Restart apache and make sure your browser does NTLM authentication
+
+    Hint for Mozilla Firefox: **network.automatic-ntlm-auth.trusted-uris**
+         
+11. Open GS5 in your browser. You are logged in automatically. :-)
+    
+    Done!
