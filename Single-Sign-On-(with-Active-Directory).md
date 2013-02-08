@@ -9,9 +9,9 @@
         #service shorewall stop
         #update-rc.d -f remove shorewall
 
-4. Configure krb5 and samba to fit into your environment
+4. Configure **krb5** and **samba** to fit into your environment
 
-  /etc/samba/smb.conf:
+  **/etc/samba/smb.conf**:
  
         workgroup = yourwindowsdomain
         realm = YOUR.REALM
@@ -61,7 +61,7 @@
 
          #a2enmod auth_ntlm_winbind
 
-  /etc/apache2/sites-enabled/gemeinschaft:
+  **/etc/apache2/sites-enabled/gemeinschaft**:
 
          <Directory /opt/gemeinschaft/public>
                 AllowOverride all
