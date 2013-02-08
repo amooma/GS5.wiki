@@ -58,7 +58,7 @@ You need a GS 5.1 installation! Version 5.0 and earlier doesn't support this fun
 
 8. Add apache user to winbind group
 
-          #adduser www-run winbindd_priv
+          #adduser www-data winbindd_priv
 
 9. Configure apache to do the authentication
 
