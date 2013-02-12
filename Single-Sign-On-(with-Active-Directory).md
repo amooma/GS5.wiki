@@ -62,6 +62,8 @@ You need a GS 5.1 installation! Version 5.0 and earlier doesn't support this fun
 
 9. Configure apache to do the authentication
 
+   Apache needs to know when to do ntlm_auth and when not. Phones cannot do ntlm_auth. Workstations can. In most environments phones and workstations are in different networks, e.g. phones 10.0.0.0/8 and workstations 172.16.0.0/16.
+
          #a2enmod auth_ntlm_winbind
 
   **/etc/apache2/sites-enabled/gemeinschaft**:
@@ -86,6 +88,8 @@ You need a GS 5.1 installation! Version 5.0 and earlier doesn't support this fun
                 Satisfy any
                 ### AD auth ###
         </Directory>
+
+   Other ways to separate phones from workstations work, too. Be creative!
 
 10. Restart apache and make sure your browser does NTLM authentication
 
