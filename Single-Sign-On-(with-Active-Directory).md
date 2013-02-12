@@ -6,7 +6,7 @@ You need a GS 5.1 installation! Version 5.0 and earlier doesn't support this fun
 
         #aptitude install libapache2-mod-auth-ntlm-winbind krb5-user samba-common-bin
 
-3. Stop firewall
+3. Stop firewall if you experience problems with step 5 or 6
 
         #service shorewall stop
         #update-rc.d -f remove shorewall
