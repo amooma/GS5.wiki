@@ -28,6 +28,24 @@ register = true
 extension = +15551234567
 ```
 
+
+### sipgate trunk
+/opt/GS5/misc/freeswitch/scripts/ini/gateways.ini
+```
+[sipgate_1234500e0]
+profile = gemeinschaft
+name = sipgate-trunk
+username = 1234500e0
+password = XXXYYY
+proxy = sipconnect.sipgate.de
+from-user = 1234500e0
+from-domain = sipconnect.sipgate.de
+register = true
+expire-seconds = 600
+ping = 25
+extension = {sip_to_user}
+```
+
 ##routes.ini:
 /opt/GS5/misc/freeswitch/scripts/ini/routes.ini
 ```
