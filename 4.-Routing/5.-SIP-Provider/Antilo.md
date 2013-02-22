@@ -8,11 +8,11 @@ Die Datei /opt/GS5/misc/freeswitch/scripts/ini/gateways.ini enthält die Konfigu
 ```
 [gateway1]
 profile = gemeinschaft
-username = ?????
-password = ?????
-proxy = ??????
+username = 
+password = 
+proxy = gate.ngn        (oder sip.antilo.de von extern)
 expire-seconds = 600
-register = true
+register = false
 extension = {sip_to_user}
 caller-id-in-from = true
 ```
