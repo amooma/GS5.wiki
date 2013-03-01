@@ -53,14 +53,13 @@ Bereits installierte Add-Ons werden dabei mit einem Sternchen vorne dran gekennz
 
 4. Über den Befehl `sudo gs-addon help` erhält man eine Übersicht weiterer Befehle:
 `````
-gsmaster@comgate:~$ sudo gs-addon help
+gsmaster@gs5:~$ sudo gs-addon help
 ***    ------------------------------------------------------------------
 ***     GEMEINSCHAFT SYSTEM ADD-ON MANAGEMENT v1.0.2
 ***     Base System Build: #1302281156
 ***    ------------------------------------------------------------------
 
 Usage: gs-addon [ install | remove | list | search | status ] <ADD-ON NAME>
-
 `````
 
 5. Ein Add-On wird mittels `sudo gs-addon install <ADD-ON NAME>` installiert. Ersetzt man `install` durch `remove`, so wird es wieder entfernt.
