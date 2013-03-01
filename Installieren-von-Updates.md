@@ -8,5 +8,5 @@ Seit Gemeinschaft Version 5.1 gibt es eine Möglichkeit Updates und Bugfixes üb
 
 Auch ist es wichtig zu erwähnen, dass ein Update derzeit nur innerhalb eines Minor-Release Zweigs möglich ist (also z.B. von 5.1.0 auf 5.1.1, nicht aber auf eine spätere 5.2.0). Es ist einfach schwierig alle Eventualitäten für ein Update auf eine neue Version mit vielen Neuerungen/Änderungen zu berücksichtigen. Für diesen Fall ist deshalb eine saubere Neuinstallation vorgesehen; vorhandene Einstellungen und Dateien können über die Weboberfläche über die Backup-Funktion gesichert und anschließend nach der Installation der neuen Version daraus wiederhergestellt werden.
 
-## Aktualisierung der Systemumgebung
+### Aktualisierung der Systemumgebung
 Es ist auch möglich lediglich die Systemumgebung ansich zu aktualisieren.
