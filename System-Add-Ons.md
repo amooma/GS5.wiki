@@ -49,7 +49,20 @@ GENERAL ADD-ONS
 ***    ------------------------------------------------------------------
 `````
 
-4. Über den Befehl `sudo gs-addon help` erhält man eine Übersicht weiterer Befehle.
+Bereits installierte Add-Ons werden dabei mit einem Sternchen vorne dran gekennzeichnet.
+
+4. Über den Befehl `sudo gs-addon help` erhält man eine Übersicht weiterer Befehle:
+`````
+gsmaster@comgate:~$ sudo gs-addon help
+***    ------------------------------------------------------------------
+***     GEMEINSCHAFT SYSTEM ADD-ON MANAGEMENT v1.0.2
+***     Base System Build: #1302281156
+***    ------------------------------------------------------------------
+
+Usage: gs-addon [ install | remove | list | search | status ] <ADD-ON NAME>
+
+`````
+
 5. Ein Add-On wird mittels `sudo gs-addon install <ADD-ON NAME>` installiert. Ersetzt man `install` durch `remove`, so wird es wieder entfernt.
 
 *HINWEIS:* Es ist sinnvoll vor dem Installieren eines Add-Ons die Gemeinschaft Systemumgebung zu aktualisieren, um die aktuellste Version der Add-Ons zu installieren.
