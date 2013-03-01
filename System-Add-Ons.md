@@ -54,3 +54,7 @@ GENERAL ADD-ONS
 
 *HINWEIS:* Es ist sinnvoll vor dem Installieren eines Add-Ons die Gemeinschaft Systemumgebung zu aktualisieren, um die aktuellste Version der Add-Ons zu installieren.
 Der Befehl `sudo gse-update` macht genau das.
+
+### Aktualisieren von bereits installierten Add-Ons
+Derzeit werden installierte Add-Ons nicht automatisch aktualisiert, sofern sich dabei eine Neuerung ergibt.
+Wenn eine Neuerung bekannt ist, die man gerne haben möchte, dann kann man einfach nach einem `gse-update` das jeweilige Add-On mittels `remove` entfernen und anschließend erneut installieren.
