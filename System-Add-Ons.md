@@ -1,7 +1,7 @@
 Seit Gemeinschaft Version 5.1 ist es möglich über die Linux Konsole weitere optionale Systembestandteile nachzuinstallieren, sogenannte System Add-Ons.
 
-1. Login als Benutzer `gsmaster`.
-2. Der Befehl `sudo gs-addon list` zeigt eine Liste der verfügbaren Add-Ons an.
+* Login als Benutzer `gsmaster`.
+* Der Befehl `sudo gs-addon list` zeigt eine Liste der verfügbaren Add-Ons an.
 
 `````
 gsmaster@gs5:~$ sudo gs-addon list
@@ -51,7 +51,7 @@ GENERAL ADD-ONS
 
 Bereits installierte Add-Ons werden dabei mit einem Sternchen vorne dran gekennzeichnet.
 
-4. Über den Befehl `sudo gs-addon help` erhält man eine Übersicht weiterer Befehle:
+* Über den Befehl `sudo gs-addon help` erhält man eine Übersicht weiterer Befehle:
 
 `````
 gsmaster@gs5:~$ sudo gs-addon help
@@ -63,7 +63,7 @@ gsmaster@gs5:~$ sudo gs-addon help
 Usage: gs-addon [ install | remove | list | search | status ] <ADD-ON NAME>
 `````
 
-5. Ein Add-On wird mittels `sudo gs-addon install <ADD-ON NAME>` installiert. Ersetzt man `install` durch `remove`, so wird es wieder entfernt.
+* Ein Add-On wird mittels `sudo gs-addon install <ADD-ON NAME>` installiert. Ersetzt man `install` durch `remove`, so wird es wieder entfernt.
 
 *HINWEIS:* Es ist sinnvoll vor dem Installieren eines Add-Ons die Gemeinschaft Systemumgebung zu aktualisieren, um die aktuellste Version der Add-Ons zu installieren.
 Der Befehl `sudo gse-update` macht genau das.
