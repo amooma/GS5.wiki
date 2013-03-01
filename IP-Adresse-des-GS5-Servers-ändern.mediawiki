@@ -6,3 +6,5 @@ Falls man die IP-Adresse der GS5 Installation ändern muss, dann muss man das an
 In diesem Beispiel die die IP-Adresse auf 192.168.27.2 geändert. Danach ist ein Neustart von Freeswitch notwendig. Der Erfolg lässt sich mit _lsof -i -P -n|grep :5060_ überprüfen.
 
 Der Beitrag bezieht sich auf GS 5.1beta2
+
+Nachtrag: Mit Erscheinen von GS 5.1 sind die manuellen Anpassungen nicht mehr notwendig.
