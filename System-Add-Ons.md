@@ -52,6 +52,7 @@ GENERAL ADD-ONS
 Bereits installierte Add-Ons werden dabei mit einem Sternchen vorne dran gekennzeichnet.
 
 4. Über den Befehl `sudo gs-addon help` erhält man eine Übersicht weiterer Befehle:
+
 `````
 gsmaster@gs5:~$ sudo gs-addon help
 ***    ------------------------------------------------------------------
