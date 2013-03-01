@@ -1,4 +1,4 @@
-Seit Gemeinschaft Version 5.1 gibt es eine Möglichkeit Updates und Bugfixes zu installieren.
+Seit Gemeinschaft Version 5.1 gibt es eine Möglichkeit Updates und Bugfixes über die Konsole zu installieren.
 
 * Login als Benutzer `gsmaster`.
 * Der Befehl `sudo gs-update` startet den Update-Prozess.
