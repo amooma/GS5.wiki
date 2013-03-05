@@ -2,7 +2,7 @@ Seit Gemeinschaft Version 5.1 gibt es eine Möglichkeit Updates und Bugfixes üb
 
 * Login als Benutzer `gsmaster`.
 * Der Befehl `sudo gs-update` startet den Update-Prozess.
-* Anschließend ist ein Neustart notwendig, um den Update-Prozess abzuschließen. Die Aktualisierung wird zunächst nur geplant und es werden noch keine Änderungen am System vorgenommen, der Betrieb wird deshalb nicht gestört. Eine geplante Aktualiserung kann deshalb jederzeit noch mit `gs-update --cancel` abgebrochen werden.
+* Anschließend ist ein Neustart (`sudo reboot`) notwendig, um den Update-Prozess abzuschließen. Die Aktualisierung wird zunächst nur geplant und es werden noch keine Änderungen am System vorgenommen, der Betrieb wird deshalb nicht gestört. Eine geplante Aktualiserung kann deshalb jederzeit noch mit `gs-update --cancel` abgebrochen werden.
 
 **BITTE UNBEDINGT BEACHTEN:** Diese Möglichkeit der Aktualisierung wird von Amooma derzeit _nicht_ offiziell supportet.
 
