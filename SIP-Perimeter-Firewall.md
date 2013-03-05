@@ -6,3 +6,5 @@ Den Status kann man auch über die GUI einsehen:
 Gesperrte Adressen sind mit einem Feuer-Symbol gekennzeichnet, momentan als verdächtig eingestufte haben ein Dreieck mit einem Ausrufezeichen darin.
 
 Dort können auch gesperrte Adressen wieder entsperrt werden.
+
+![Intruders](http://65.23.153.46/gemeinschaft/gs51_intruders.png)
