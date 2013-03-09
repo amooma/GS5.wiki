@@ -10,3 +10,4 @@ Auch ist es wichtig zu erwähnen, dass ein Update derzeit nur innerhalb eines Mi
 
 ### Aktualisierung der Systemumgebung
 Es ist auch möglich lediglich die Systemumgebung ansich zu aktualisieren.
+Dazu kann man den Befehl `gse-update` direkt aufrufen.
