@@ -96,5 +96,7 @@ You need a GS 5.1 installation! Version 5.0 and earlier doesn't support this fun
     Hint for Mozilla Firefox: **network.automatic-ntlm-auth.trusted-uris**
          
 11. Open GS5 in your browser. You are logged in automatically. :-)
-    
-    Done!
+
+12. Finally you'll have to setup winbind to be started automatically:
+
+         update-rc.d winbind defaults
