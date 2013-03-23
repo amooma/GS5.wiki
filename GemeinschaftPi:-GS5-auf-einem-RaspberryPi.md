@@ -13,3 +13,6 @@ Die fertige Installation unterscheidet sich im Grunde nicht von einer Installati
 ### Weitere Informationen zur Art des Images
 Grundsätzlich wurde das offizielle RaspberryPi Image von www.raspberrypi.org als Grundlage hergenommen, so dass die direkte Unterstützung für die Hardware gegeben ist. Allerdings wurden aus Platzgründen eine ganze Menge Pakete entfernt (ggf. sind sie aber durch die Installation von Gemeinschaft teilweise wieder hinzugefügt worden), zum Beispiel die grafische Oberfläche und alles was dazu gehört.
 GemeinschaftPi ist eher dafür gedacht alleine auf einem dedizierten Gerät betrieben zu werden. Es hat genug mit Gemeinschaft zu tun, daher kann man nicht mehr allzu viel nebenher nachinstallieren. Das bleibt aber natürlich jedem selbst überlassen.
+
+## Gibt es die gewohnten Images für Development und Produktion?
+Ja, selbstverständlich! Es wird sowohl die aktuelle Produktivversion als auch eine Version mit dem aktuellen Entwicklungsstand angeboten. So wie bereits bei den ISO Images.
