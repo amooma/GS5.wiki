@@ -1,7 +1,7 @@
 Wer auch mobile Endgeräte einsetzt (z.B. Groundwire ([iOS](http://www.acrobits.cz/11/acrobits-groundwire-for-iphone), [Android](http://www.acrobits.cz/94/groundwire-for-android) ), der kommt schnell darauf für eine stabilere und vor allem Bandbreiten sparende Sprachübertragung über das Mobilfunknetz den G.729 Codec einzusetzen.
 
 Dieser Codec ist jedoch kostenpflichtig, sofern man einen Datenstream erzeugt oder verändert/transkodiert.
-Beide Teilnehmer (also Server und Endgerät) müssen den Codec deshalb als lizensierte Version Unterstützung. Bei Groundwire kann man diesen entsprechend [nachkaufen](http://www.acrobits.cz/hesk/knowledgebase.php?article=48) und auch für FreeSWITCH besteht die Möglichkeit eine Lizenz abhängig der Anzahl unterstützter Kanäle [zu erwerben](http://www.freeswitch.org/node/235).
+Beide Teilnehmer (also Server und Endgerät) müssen den Codec deshalb als lizensierte Version unterstützen. Bei Groundwire kann man diesen entsprechend [nachkaufen](http://www.acrobits.cz/hesk/knowledgebase.php?article=48) und auch für FreeSWITCH besteht die Möglichkeit eine Lizenz abhängig der Anzahl unterstützter Kanäle [zu erwerben](http://www.freeswitch.org/node/235).
 
 Gemeinschaft ist darauf ab Version 5.1 vorbereitet und unterstützt eine vereinfachte Aktivierung der Lizenz auf dem Server mittels Add-On.
 
