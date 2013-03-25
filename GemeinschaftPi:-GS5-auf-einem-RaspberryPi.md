@@ -7,7 +7,7 @@ Die fertige Installation unterscheidet sich im Grunde nicht von einer Installati
 3. Das von der AMOOMA Webseite herunter geladene Image ist im 7zip Format gepackt (Dateiendung ".img.7z") und muss vor der üblichen Übertragung auf die SD-Karte entpackt werden. Das sollte mit allen modernen Packprogrammen möglich sein. Danach heißt die Datei nur noch ".img" hinten. Das ist das Image für die SD-Karte.
 4. Während des ersten Starts wird zwingend eine funktionierende Online-Verbindung sowie ein DHCP-Server im Netzwerk benötigt.
 5. Der erste Start kann sehr lange dauern. Je nach verwendeter SD-Karte zwischen 30 Minuten und 1 Stunde. Bitte geduldig sein und am besten einen Monitor anschließen (z.B. per HDMI an den Fernseher). Falls man keinen Monitor anschließt bitte nicht voreilig per SSH einloggen, einfach zur Sicherheit 1 Stunde warten!
-6. Einloggen auf der Konsole kann man sich anschließend sowohl mit dem Benutzer "pi" als auch "gsmaster". Beide haben das Passwort "raspberry", welches unbedingt mittels `passwd` geändert werden sollte.
+6. Einloggen auf der Konsole kann man sich anschließend wie gewohnt mit dem Benutzer "gsmaster". Das Passwort lautet "raspberry", welches unbedingt mittels `passwd` geändert werden sollte.
 7. Weitere Neustarts gehen wesentlich schneller. Updates via gs-update sind anschließend möglich, dauern aber je nach Umfang des Updates auch mal etwas länger (hängt im Wesentlichen von den Änderungen an der Datenbank-Struktur ab). Das sollte man also mit einplanen.
 
 ### Weitere Informationen zur Art des Images
