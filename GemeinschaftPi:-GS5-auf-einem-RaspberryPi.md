@@ -12,6 +12,7 @@ Weitere Neustarts gehen wesentlich schneller. Updates via gs-update sind anschli
 7. Direkt nach dem ersten Booten muss unbedingt die Partition auf die volle Größe der Speicherkarte vergrößern und neu booten. Dazu bitte mit einem der Benutzer einloggen und "sudo raspi-config" aufrufen (wird auch automatisch gestartet, sobald man mittels sudo das erste Mal eine root-Shell öffnet).
 8. Aus Platzgründen werden keine Soundfiles mitgeliefert, diese müssen manuell nachinstalliert werden, damit die Voicemenüs korrekt funktionieren (Voicemail, Konferenz etc).
 Das geht ganz einfach mit:
+
 ````
 sudo gs-addon install fs-sounds-music-8khz
 
