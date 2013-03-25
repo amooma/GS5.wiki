@@ -15,9 +15,7 @@ Das geht ganz einfach mit:
 
 ````
 sudo gs-addon install fs-sounds-music-8khz
-
 sudo gs-addon install fs-sounds-en-callie-8khz
-
 sudo gs-addon install fs-sounds-de-tts-google-8khz
 ````
 
