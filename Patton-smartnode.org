@@ -1,5 +1,9 @@
 * Gateway-Konfig für Patton Smartnode
 
+** Allgemeine Einstellungen
+Unter http://{IP-Gemeinschaft}/gs_parameters
+muss der Parameter send_ringing_to_gateways auf true gesetzt werden damit der Anrufende ein Freiton erhält.
+
 ** Gateway Einstellungen
 Die Einstellungen werden direkt im GUI unter ab GS5.1.2 unter Gatewayeinstellungen gemacht:
 
