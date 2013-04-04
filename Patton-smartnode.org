@@ -12,7 +12,7 @@ Die Einstellungen werden direkt im GUI unter ab GS5.1.2 unter Gatewayeinstellung
 |domain        |{IP-Adresse des Smartnode}  |            
 |register      |false|
 |auth_source   |sip_from_host|
-|auth_pattern  |^192.168.50.65|
+|auth_pattern  |^{IP-Adresse des Smartnode}|
 |number_source |sip_to_user|
 
 ** Einstellungen im SmartNode
