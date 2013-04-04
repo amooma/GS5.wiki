@@ -23,6 +23,8 @@
     0. [[dus.net|dus.net]]
 0. [[Mediagateways|6.-Mediagateways]]
     0. [[Berofix|1.-Berofix]]
+    0. [[Patton Smartnode|Patton Smartnode]]
+
 
 ### [[☰|5.-ISDN-und-Analog]] 5. ISDN-und-Analog
 0. [[Welche-ISDN-Karte-soll-ich-kaufen|Welche-ISDN-Karte-soll-ich-kaufen]]
