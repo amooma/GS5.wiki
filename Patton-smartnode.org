@@ -1,0 +1,222 @@
+* Gateway-Konfig für Patton Smartnode
+
+** Gateway Einstellungen
+Die Einstellungen werden direkt im GUI unter ab GS5.1.2 unter Gatewayeinstellungen gemacht:
+
+|Name          |Value                       |
+|--------------+----------------------------|
+|domain        |{IP-Adresse des Smartnode}  |            
+|register      |false|
+|auth_source   |sip_from_host|
+|auth_pattern  |^192.168.50.65|
+|number_source |sip_to_user|
+
+** Einstellungen im SmartNode
+Im Beispiel wurde ein SmartNode 4638 mit der Softwareversion R5.2 2009-01-14 H323 SIP BRI verwendet.
+#+BEGIN_EXAMPLE 
+#----------------------------------------------------------------#
+#                                                                #
+# SN4638/5BIS                                                    #
+# R5.2 2009-01-14 H323 SIP BRI                                   #
+# 2013-04-04T09:50:47                                            #
+# SN/xxxxxxxxxxxx                                                #
+# Generated configuration file                                   #
+#                                                                #
+#----------------------------------------------------------------#
+
+cli version 3.20
+dns-client server {dns-IP}
+dns-client server {dns2-IP}
+dns-relay
+webserver port 80 language en
+sntp-client
+sntp-client server primary 129.132.2.21 port 123 version 4
+
+system
+
+  ic voice 0
+    low-bitrate-codec g729
+
+system
+  clock-source 1 bri 0 0
+  clock-source 2 bri 0 1
+  clock-source 3 bri 0 2
+  clock-source 4 bri 0 3
+  clock-source 5 bri 0 4
+
+profile napt NAPT_WAN
+
+profile ppp default
+
+profile tone-set default
+
+profile voip default
+  codec 1 g711alaw64k rx-length 20 tx-length 20
+  codec 2 g711ulaw64k rx-length 20 tx-length 20
+
+profile pstn default
+
+profile sip default
+
+profile aaa default
+  method 1 local
+  method 2 none
+
+context ip router
+
+  interface WAN
+    ipaddress dhcp
+    use profile napt NAPT_WAN
+    tcp adjust-mss rx mtu
+    tcp adjust-mss tx mtu
+
+  interface LAN
+    ipaddress {IP-Adresse Patton} 255.255.255.0
+    tcp adjust-mss rx mtu
+    tcp adjust-mss tx mtu
+
+context ip router
+  route 0.0.0.0 0.0.0.0 {Gateway-IP} 0
+
+context cs switch
+
+  routing-table calling-e164 RT_CALLED
+
+  interface isdn IF_TE_00
+    route call dest-interface IF_SIP_ASTERISK
+    dtmf-dialing
+
+  interface isdn IF_TE_01
+    route call dest-interface IF_SIP_ASTERISK
+    dtmf-dialing
+
+  interface isdn IF_TE_02
+    route call dest-interface IF_SIP_ASTERISK
+    dtmf-dialing
+
+  interface isdn IF_TE_03
+    route call dest-interface IF_SIP_ASTERISK
+
+  interface isdn IF_TE_04
+
+  interface sip IF_SIP_ASTERISK
+    bind context sip-gateway Gemeinschaft
+    route call dest-interface IF_TE_00
+    remote {IP-Adresse Gemeinschaft} 5060
+
+context cs switch
+  no shutdown
+
+context sip-gateway Gemeinschaft
+
+  interface IF_GW_LAN
+    bind interface LAN context router port 5060
+
+context sip-gateway Gemeinschaft
+  no shutdown
+
+port ethernet 0 0
+  medium auto
+  encapsulation ip
+  bind interface WAN router
+  no shutdown
+
+port ethernet 0 1
+  medium auto
+  encapsulation ip
+  bind interface LAN router
+  no shutdown
+
+port bri 0 0
+  clock auto
+  encapsulation q921
+
+  q921
+    protocol pp
+    uni-side auto
+    encapsulation q931
+
+    q931
+      protocol dss1
+      uni-side user
+      bchan-number-order ascending
+      encapsulation cc-isdn
+      bind interface IF_TE_00 switch
+
+port bri 0 0
+  no shutdown
+
+port bri 0 1
+  clock auto
+  encapsulation q921
+
+  q921
+    protocol pp
+    uni-side auto
+    encapsulation q931
+
+    q931
+      protocol dss1
+      uni-side user
+      bchan-number-order ascending
+      encapsulation cc-isdn
+      bind interface IF_TE_01 switch
+
+port bri 0 1
+  no shutdown
+
+port bri 0 2
+  clock auto
+  encapsulation q921
+
+  q921
+    protocol pp
+    uni-side auto
+    encapsulation q931
+
+    q931
+      protocol dss1
+      uni-side user
+      bchan-number-order ascending
+      encapsulation cc-isdn
+      bind interface IF_TE_02 switch
+
+port bri 0 2
+  no shutdown
+
+port bri 0 3
+  clock auto
+  encapsulation q921
+
+  q921
+    protocol pp
+    uni-side auto
+    encapsulation q931
+
+    q931
+      protocol dss1
+      uni-side user
+      bchan-number-order ascending
+      encapsulation cc-isdn
+      bind interface IF_TE_03 switch
+
+port bri 0 3
+  no shutdown
+
+port bri 0 4
+  clock auto
+  encapsulation q921
+
+  q921
+    uni-side auto
+    encapsulation q931
+
+    q931
+      protocol dss1
+      uni-side net
+      bchan-number-order ascending
+
+port bri 0 4
+  shutdown
+#+END_EXAMPLE 
+
