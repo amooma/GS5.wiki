@@ -20,7 +20,7 @@ sudo gs-addon install fs-sounds-de-tts-google-8khz
 ````
 
 ### Performance Hinweise
-Für eine ausreichende Performance ist die verwendete SD-Karte von entscheidender Bedeutung. Hier sollte nicht am falschen Ende gespart werden. Es wird unbedingt eine SDHC-Karte der Klasse 10 empfohlen. Unsere Tests wurden mit einer [SanDisk Extreme SDHC Class10 UHS-1 45 MB/s 16GB](http://www.ebay.de/itm/140956886713) durchgeführt.
+Für eine ausreichende Performance ist die verwendete SD-Karte von entscheidender Bedeutung. Hier sollte nicht am falschen Ende gespart werden. Es wird unbedingt eine SDHC-Karte der Klasse 10 empfohlen. Unsere Tests wurden mit einer [SanDisk Extreme SDHC Class10 UHS-1 45 MB/s 16GB](http://www.ebay.de/sch/i.html?_nkw=sandisk+sdhc+16gb+extreme+45&_sacat=0&_odkw=sandisk+sdhc+16gb+extreme&LH_BIN=1&_sop=15&_osacat=0&_from=R40) durchgeführt.
 Inzwischen gibt es noch die nochmals schnellere [SanDisk Extreme Pro SDHC Class10 UHS-1 95 MB/s 16GB](http://www.ebay.de/sch/i.html?_nkw=sandisk+sdhc+16gb+extreme+pro&_sacat=0&_odkw=sandisk+sdhc+16gb+extreme&LH_BIN=1&_sop=15&_osacat=0&_from=R40), welche bisher jedoch nicht getestet werden konnte.
 
 ### Weitere Informationen zur Art des Images
