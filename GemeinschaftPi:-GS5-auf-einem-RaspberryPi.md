@@ -3,7 +3,7 @@ Das bereitgestellte Image für einen RaspberryPi ermöglicht die einfache Inbetr
 Die fertige Installation unterscheidet sich im Grunde nicht von einer Installation auf einem PC mit dem ISO Image. Trotzdem gibt es einige Dinge, die man für eine saubere Inbetriebnahme beachten sollte.
 
 1. Es wird dringend empfohlen einen RaspberryPi Revision B einzusetzen. Dieser hat doppelt so viel Arbeitsspeicher (512 MB statt 256 MB). Im Grunde kann man direkt sagen, dass die Revision A Variante mit ziemlicher Sicherheit nicht richtig läuft.
-2. Es wird mindestens eine SD-Karte mit einer Größe von 4 GB benötigt (besser 8 GB).
+2. Es wird mindestens eine SD-Karte mit einer Größe von 4 GB benötigt (besser 8 GB). Auch die Geschwindigkeit der Karte ist wichtig, siehe dazu [unten](#Performance-Hinweise).
 3. Das von der AMOOMA Webseite herunter geladene Image ist im 7zip Format gepackt (Dateiendung ".img.7z") und muss vor der üblichen Übertragung auf die SD-Karte entpackt werden. Das sollte mit allen modernen Packprogrammen möglich sein. Danach heißt die Datei nur noch ".img" hinten. Das ist das Image für die SD-Karte.
 4. Während des ersten Starts wird zwingend eine funktionierende Online-Verbindung sowie ein DHCP-Server im Netzwerk benötigt.
 5. Der erste Start kann sehr lange dauern. Je nach verwendeter SD-Karte zwischen 30 Minuten und 1 Stunde. Bitte geduldig sein und am besten einen Monitor anschließen (z.B. per HDMI an den Fernseher). Falls man keinen Monitor anschließt bitte nicht voreilig per SSH einloggen, einfach zur Sicherheit 1 Stunde warten!
