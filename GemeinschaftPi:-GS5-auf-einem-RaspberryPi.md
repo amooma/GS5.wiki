@@ -9,7 +9,7 @@ Die fertige Installation unterscheidet sich im Grunde nicht von einer Installati
 5. Der erste Start kann sehr lange dauern. Je nach verwendeter SD-Karte zwischen 30 Minuten und 1 Stunde. Bitte geduldig sein und am besten einen Monitor anschließen (z.B. per HDMI an den Fernseher). Falls man keinen Monitor anschließt bitte nicht voreilig per SSH einloggen, einfach zur Sicherheit 1 Stunde warten!
 Weitere Neustarts gehen wesentlich schneller. Updates via gs-update sind anschließend möglich, dauern aber je nach Umfang des Updates auch mal etwas länger (hängt im Wesentlichen von den Änderungen an der Datenbank-Struktur ab). Das sollte man also mit einplanen.
 6. Einloggen auf der Konsole kann man sich anschließend wie gewohnt mit dem Benutzer "gsmaster" oder "pi". Das Passwort lautet jeweils "raspberry". Dieses sollte für beide Accounts unbedingt mittels `passwd` geändert werden.
-7. Direkt nach dem ersten Booten muss unbedingt die Partition auf die volle Größe der Speicherkarte vergrößern und neu booten. Dazu bitte mit einem der Benutzer einloggen und "sudo raspi-config" aufrufen (wird auch automatisch gestartet, sobald man mittels sudo das erste Mal eine root-Shell öffnet).
+7. Direkt nach dem ersten Booten muss man unbedingt die Partition auf die volle Größe der Speicherkarte vergrößern und neu booten. Dazu bitte mit einem der Benutzer einloggen und "sudo raspi-config" aufrufen (wird auch automatisch gestartet, sobald man mittels sudo das erste Mal eine root-Shell öffnet).
 8. Aus Platzgründen werden keine Soundfiles mitgeliefert, diese müssen manuell nachinstalliert werden, damit die Voicemenüs korrekt funktionieren (Voicemail, Konferenz etc).
 Das geht ganz einfach mit:
 
