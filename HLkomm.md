@@ -1,4 +1,3 @@
-
 # Gemeinschaft 5.1
 
 ### Gateway Konfiguration
@@ -55,6 +54,13 @@ Pattern: ^0([1-9]%d+)$
 Replacement: +49%1
 Action: set
 Mandatory: false
+```
+
+### Outbound Route
+```
+Table: outbound
+Name: hl-out
+Endpoint: hlkomm   [GATEWAY-NAME]
 ```
 
 ####Liste Routen-Elemente-OUTBOUND
