@@ -71,3 +71,4 @@ Der Befehl `sudo gse-update` macht genau das.
 ### Aktualisieren von bereits installierten Add-Ons
 Derzeit werden installierte Add-Ons nicht automatisch aktualisiert, sofern sich dabei eine Neuerung ergibt.
 Wenn eine Neuerung bekannt ist, die man gerne haben möchte, dann kann man einfach nach einem `gse-update` das jeweilige Add-On mittels `remove` entfernen und anschließend erneut installieren.
+Hinweis: In der aktuellen Entwicklerversion werden nun auch Aktualisierungen der Add-Ons automatisch berücksichtigt.
