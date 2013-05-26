@@ -59,6 +59,44 @@ extension = {sip_to_user}
 ### Gateway Konfiguration
 ![Gateway Sipgate](http://65.23.153.46/gemeinschaft/gs51_gw_sipgate.png)
 
+### Sipgate Trunk
+```
+<gateway description="Sipgate Trunk" identifier="gateway1" inbound="true" name="Sipgate Trunk" outbound="true" technology="sip">
+	<gateway_settings count="6">
+		<setting class_type="String" description="" name="domain" value="sipconnect.sipgate.de"/>
+		<setting class_type="String" description="" name="username" value="1234567t0"/>
+		<setting class_type="String" description="" name="password" value="ABC123"/>
+		<setting class_type="String" description="" name="number_source" value="sip_to_user"/>
+		<setting class_type="String" description="" name="auth_source" value="sip_gateway"/>
+		<setting class_type="String" description="" name="auth_pattern" value="^gateway1"/>
+	</gateway_settings>
+	<gateway_parameters count="5">
+		<parameter class_type="String" description="" name="from-user" value="1234567t0"/>
+		<parameter class_type="String" description="" name="from-domain" value="sipconnect.sipgate.de"/>
+		<parameter class_type="String" description="" name="proxy" value="sipconnect.sipgate.de"/>
+		<parameter class_type="String" description="" name="expire-seconds" value="600"/>
+		<parameter class_type="String" description="" name="ping" value="25"/>
+	</gateway_parameters>
+	<call_routes count="2">
+		<call_route name="Sipgate Trunk" position="1" routing_table="outbound">
+			<route_elements count="4">
+				<route_element action="set" mandatory="true" pattern="^%+(49.+)$" position="1" replacement="%1" var_in="val:caller_id_numbers" var_out="caller_id_number"/>
+				<route_element action="match" mandatory="true" pattern="^%+(%d+)$" position="2" replacement="+%1" var_in="destination_number" var_out="destination_number"/>
+				<route_element action="set" mandatory="false" pattern="" position="3" replacement=""{caller_id_name}" <sip:{caller_id_number}@{domain}>" var_in="" var_out="hdr:P-Preferred-Identity"/>
+				<route_element action="set" mandatory="false" pattern="^true" position="4" replacement="id" var_in="clir" var_out="hdr:Privacy"/>
+			</route_elements>
+		</call_route>
+		<call_route name="Julian Privat" position="3" routing_table="outbound">
+			<route_elements count="3">
+				<route_element action="set" mandatory="true" pattern="^%+(493012345.+)$" position="1" replacement="%1" var_in="val:caller_id_numbers" var_out="caller_id_number"/>
+				<route_element action="match" mandatory="true" pattern="^%+(%d+)$" position="2" replacement="+%1" var_in="destination_number" var_out="destination_number"/>
+				<route_element action="set" mandatory="false" pattern="" position="3" replacement=""{caller_id_name}" <sip:{caller_id_number}@{domain}>" var_in="" var_out="hdr:P-Preferred-Identity"/>
+			</route_elements>
+		</call_route>
+	</call_routes>
+</gateway>
+```
+
 ### Eingehende Route
 ![Inbound Sipgate](http://65.23.153.46/gemeinschaft/gs51_inbound_sipgate.png)
 
