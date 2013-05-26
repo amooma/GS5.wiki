@@ -77,20 +77,13 @@ extension = {sip_to_user}
 		<parameter class_type="String" description="" name="expire-seconds" value="600"/>
 		<parameter class_type="String" description="" name="ping" value="25"/>
 	</gateway_parameters>
-	<call_routes count="2">
+	<call_routes count="1">
 		<call_route name="Sipgate Trunk" position="1" routing_table="outbound">
 			<route_elements count="4">
 				<route_element action="set" mandatory="true" pattern="^%+(49.+)$" position="1" replacement="%1" var_in="val:caller_id_numbers" var_out="caller_id_number"/>
 				<route_element action="match" mandatory="true" pattern="^%+(%d+)$" position="2" replacement="+%1" var_in="destination_number" var_out="destination_number"/>
 				<route_element action="set" mandatory="false" pattern="" position="3" replacement=""{caller_id_name}" <sip:{caller_id_number}@{domain}>" var_in="" var_out="hdr:P-Preferred-Identity"/>
 				<route_element action="set" mandatory="false" pattern="^true" position="4" replacement="id" var_in="clir" var_out="hdr:Privacy"/>
-			</route_elements>
-		</call_route>
-		<call_route name="Julian Privat" position="3" routing_table="outbound">
-			<route_elements count="3">
-				<route_element action="set" mandatory="true" pattern="^%+(493012345.+)$" position="1" replacement="%1" var_in="val:caller_id_numbers" var_out="caller_id_number"/>
-				<route_element action="match" mandatory="true" pattern="^%+(%d+)$" position="2" replacement="+%1" var_in="destination_number" var_out="destination_number"/>
-				<route_element action="set" mandatory="false" pattern="" position="3" replacement=""{caller_id_name}" <sip:{caller_id_number}@{domain}>" var_in="" var_out="hdr:P-Preferred-Identity"/>
 			</route_elements>
 		</call_route>
 	</call_routes>
