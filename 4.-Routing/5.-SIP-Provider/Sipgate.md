@@ -57,9 +57,7 @@ extension = {sip_to_user}
 # Gemeinschaft 5.1
 
 ### Gateway Konfiguration
-![Gateway Sipgate](http://65.23.153.46/gemeinschaft/gs51_gw_sipgate.png)
-
-#### Sipgate Trunk Gateway Konfiguration
+#### Sipgate Trunk
 ```
 <gateway description="Sipgate Trunk" identifier="gateway1" inbound="true" name="Sipgate Trunk" outbound="true" technology="sip">
 	<gateway_settings count="6">
@@ -86,12 +84,13 @@ extension = {sip_to_user}
 				<route_element action="set" mandatory="false" pattern="^true" position="4" replacement="id" var_in="clir" var_out="hdr:Privacy"/>
 			</route_elements>
 		</call_route>
+		<call_route endpoint_type="phonenumber" name="strip international prefix" position="1" routing_table="inbound">
+			<route_elements count="3">
+				<route_element action="match" mandatory="true" pattern="^00([1-9]%d+)$" position="1" replacement="+%1" var_in="destination_number" var_out="destination_number"/>
+				<route_element action="set" mandatory="false" pattern="^00([1-9]%d+)$" position="2" replacement="+%1" var_in="caller_id_number" var_out="caller_id_number"/>
+				<route_element action="set" mandatory="false" pattern="^0([1-9]%d+)$" position="3" replacement="+49%1" var_in="caller_id_number" var_out="caller_id_number"/>
+			</route_elements>
+		</call_route>
 	</call_routes>
 </gateway>
 ```
-
-### Eingehende Route
-![Inbound Sipgate](http://65.23.153.46/gemeinschaft/gs51_inbound_sipgate.png)
-
-### Ausgehende Route
-![Outbound Sipgate](http://65.23.153.46/gemeinschaft/gs51_outbound_sipgate.png)
