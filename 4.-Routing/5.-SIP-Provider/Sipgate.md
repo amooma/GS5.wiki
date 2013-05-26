@@ -59,7 +59,7 @@ extension = {sip_to_user}
 ### Gateway Konfiguration
 ![Gateway Sipgate](http://65.23.153.46/gemeinschaft/gs51_gw_sipgate.png)
 
-### Sipgate Trunk
+#### Sipgate Trunk Gateway Konfiguration
 ```
 <gateway description="Sipgate Trunk" identifier="gateway1" inbound="true" name="Sipgate Trunk" outbound="true" technology="sip">
 	<gateway_settings count="6">
