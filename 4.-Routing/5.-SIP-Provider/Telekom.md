@@ -23,3 +23,51 @@ caller-id-in-from = true
 [outbound]
 ^%+49(%d+)$             , 0%1
 ```
+
+# Gemeinschaft 5.1
+
+### Gateway Konfiguration
+#### Telekom Trunk
+```
+<gateway description="" identifier="gateway1" inbound="true" name="Telekom 1" outbound="true" technology="sip">
+	<gateway_settings count="6">
+		<setting class_type="String" description="" name="auth_source" value="sip_gateway"/>
+		<setting class_type="String" description="" name="auth_pattern" value="^gateway1$"/>
+		<setting class_type="String" description="" name="domain" value="tel.t-online.de"/>
+		<setting class_type="String" description="" name="username" value="XXXXXXXXX"/>
+		<setting class_type="String" description="" name="password" value="ZZZZZZZZZ"/>
+		<setting class_type="String" description="" name="number_source" value="sip_to_user"/>
+	</gateway_settings>
+	<gateway_parameters count="10">
+		<parameter class_type="String" description="" name="auth-username" value="YYYYYYYYYY@t-online.de"/>
+		<parameter class_type="String" description="" name="proxy" value="tel.t-online.de"/>
+		<parameter class_type="String" description="" name="expire-seconds" value="600"/>
+		<parameter class_type="String" description="" name="caller-id-in-from" value="true"/>
+		<parameter class_type="String" description="" name="register" value="true"/>
+		<parameter class_type="String" description="" name="profile" value="gemeinschaft"/>
+		<parameter class_type="String" description="" name="realm" value="tel.t-online.de"/>
+		<parameter class_type="String" description="" name="from-domain" value="tel.t-online.de"/>
+		<parameter class_type="String" description="" name="from-user" value="XXXXXXXXX"/>
+		<parameter class_type="String" description="" name="extension" value=""/>
+	</gateway_parameters>
+	<call_routes count="1">
+		<call_route name="default" position="1" routing_table="outbound">
+			<route_elements count="3">
+				<route_element action="match" mandatory="false" pattern="^%+49(%d+)$" position="1" replacement="0%1" var_in="destination_number" var_out="destination_number"/>
+				<route_element action="set" mandatory="false" pattern="" position="2" replacement="XXXXXXXXX" var_in="caller_id_number" var_out="caller_id_number"/>
+				<route_element action="set" mandatory="false" pattern="" position="3" replacement="XXXXXXXXX" var_in="caller_id_name" var_out="caller_id_name"/>
+			</route_elements>
+		</call_route>
+	</call_routes>
+</gateway>
+```
+
+* XXXXXXXXX = Telefonnummer inkl Vorwahl (ohne +49)
+* YYYYYYYYY = Die Zugangskennung (die Nummer, mit der man sich bei Telekom ins Benutzerportal einwählt)
+* ZZZZZZZZZZ = Das Passwort zur Zugangskennung
+
+Folgende Punkte sind wichtig:
+
+1. Die ausgehende Nummer muss auf die eigene Telefonnummer gesetzt werden, da die Telekom das sonst blockiert
+2. Die Extension muss leer sein (weiß nicht genau warum, aber sonst wird bei eingehenden Telefonate die Nummer nicht übermittelt)
+3. Man braucht ein Gateway für jede Nummer
