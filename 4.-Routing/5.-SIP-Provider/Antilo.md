@@ -139,3 +139,8 @@ Replacement:	%1
 Action:		set
 Mandatory:	true
 ```
+###Wichtig!
+Damit die Änderungen aktiv werden, muss freeswitch mit folgendem Befehl neu gestartet werden (ein reload genügt offenbar nicht):
+```
+sudo /etc/init.d/freeswitch restart
+```
