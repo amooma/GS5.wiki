@@ -20,4 +20,3 @@ Danach mit folgendem Behel den FreeSwitch neu starten:
 ```
 sudo /etc/init.d/freeswitch restart
 ```
-
