@@ -11,7 +11,10 @@ Wenn man sich diesen Ordner anschaut, enthält er im Auslieferungszustand 4 Date
 -rw-r--r-- 1 root root 2339130 Apr 15  2009 ponce-preludio-in-e-major.wav
 -rw-r--r-- 1 root root 6409496 Apr 15  2009 suite-espanola-op-47-leyenda.wav
 ```
-*Das ist in der freeswitch.xml über den node <param name="shuffle" value="true"/> voreingestellt.
+*Das ist in der freeswitch.xml über folgenden node voreingestellt;
+`
+<param name="shuffle" value="true"/> 
+`
 
 Derzeit gibt es in GS 5.1 keine Upload-GUI. Mittels scp können aber weitere Dateien hochgeladen und in diesen Ordern verschoben werden. Beispiel:
 ```
