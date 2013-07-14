@@ -14,11 +14,11 @@ Wenn man sich diesen Ordner anschaut, enthält er im Auslieferungszustand 4 Date
 Mit einem FTP-Zugang, den man mit seinem Master-User-Zugang einrichten kann, können weitere Dateien hochgeladen und in diesen Ordern verschoben werden. 
 
 Um eine bestimme MOH-Auswahl zu treffen, gibt es GS5 die variable "hold_music" (zu sehen in /gs_parameters unter dialplan > variables). Diesen Wert aber bitte NICHT überschreiben. Es gibt einen besseren Ort: Im aktiven Gateway einfach einen Extra-Parameter anlegen:
-´´´
+```
 Name: hold_music
 Value: <der Name der .wav-Datei>
 Class: String
-´´´
+```
 ###Wichtig
 Danach mit folgendem Behel den FreeSwitch neu starten:
 ```
