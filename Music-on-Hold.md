@@ -11,7 +11,10 @@ Wenn man sich diesen Ordner anschaut, enthält er im Auslieferungszustand 4 Date
 -rw-r--r-- 1 root root 2339130 Apr 15  2009 ponce-preludio-in-e-major.wav
 -rw-r--r-- 1 root root 6409496 Apr 15  2009 suite-espanola-op-47-leyenda.wav
 ```
-Mit einem FTP-Zugang, den man mit seinem Master-User-Zugang einrichten kann, können weitere Dateien hochgeladen und in diesen Ordern verschoben werden. 
+Mittels scp können weitere Dateien hochgeladen und in diesen Ordern verschoben werden. Beispiel:
+```
+scp <Vollständiger Pfad der lokalen Datei> gsmaster@<IP oder Domainname des GS5>:<Zielpfad ohne Dateiname>
+```
 
 Um eine bestimme MOH-Auswahl zu treffen, gibt es GS5 die variable "hold_music" (zu sehen in /gs_parameters unter dialplan > variables). Diesen Wert aber bitte NICHT überschreiben. Es gibt einen besseren Ort: Im aktiven Gateway einfach einen Extra-Parameter anlegen:
 ```
