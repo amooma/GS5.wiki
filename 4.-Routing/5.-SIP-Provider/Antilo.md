@@ -66,7 +66,7 @@ Nach dem Speicher wieder auf "Anzeigen" klicken und mit "+ Neu anlegen" unter de
 ```
 Var in:		destination_number
 Var out:	destination_number
-Pattern:	^(%d+)$
+Pattern:	^49(%d+)$
 Replacement:	+%1
 Action:		match
 Mandatory:	true
