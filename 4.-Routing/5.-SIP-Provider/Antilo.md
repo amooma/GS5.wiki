@@ -54,7 +54,7 @@ Hier gibt es zwei Bereiche: "Gateway Einstellungen", und "Übersicht von Gateway
 </gateway>
 ```
 
-nach dem Speichern zurück zur Tenant-Seite und die etwas versteckte "Liste Call-Routen" suche und anklicken. Dort sollten zunächst nur die Werte der Tabelle "prerouting" zu sehen sein. Ich habe hier zunächst die ersten drei Einträge "unschädlich" gemacht, indem ich jeweils auf "Bearbeiten" geklickt und bei "Pattern" jeweils ein "XXX-" davor gestellt habe. Warum? Diese Modifikation machen wir in unserer eigenen Outbound-Route. 
+nach dem Speichern zurück zur Tenant-Seite und die etwas versteckte "Liste Call-Routen" suche und anklicken. Dort sollten zunächst nur die Werte der Tabelle "prerouting" zu sehen sein. Die folgenden Setup-Werte setzen Voraus, dass das Pre-Routing nicht verändert wurde und keine "0" als Amtsholung vorweg gewählt werden muss. 
 
 Weiter: Unter in der "Liste Call-Routen" auf "+ Neu anlegen" klicken und eine Tabelle mit folgenden Parametern anlegen:
 ```
@@ -66,7 +66,7 @@ Nach dem Speicher wieder auf "Anzeigen" klicken und mit "+ Neu anlegen" unter de
 ```
 Var in:		destination_number
 Var out:	destination_number
-Pattern:	^([1-9][1-9]%d+)$ 
+Pattern:	^([1-9]%d+)$ 
 Replacement:	+%1
 Action:		match
 Mandatory:	true
@@ -90,36 +90,12 @@ Name:		outbound (oder irgendwas)
 Endpoint:	gateway:antilo
 ```
 
-Hier werden folgende Routen-Einträge angelegt (Reihenfolge beachten!), von denen die ersten das deaktivierte Pre-Routing ersetzen (kann man sicher auch anders machen), der Wert in E164 ohne + für Antilo umgewandelt und die Nummer in die Caller-ID-Nummer geschrieben wird:
+Hier werden folgende Routen-Einträge angelegt (Reihenfolge beachten!):
 ```
 Var in:		destination_number
 Var out:	destination_number
-Pattern:	^49(%d+)$
-Replacement:	+49%1
-Action:		match
-Mandatory:	false
-```
-```
-Var in:		destination_number
-Var out:	destination_number
-Pattern:	^00(%d+)$
-Replacement:	+%1
-Action:		match
-Mandatory:	false
-```
-```
-Var in:		destination_number
-Var out:	destination_number
-Pattern:	^0(%d+)$
-Replacement:	+49%1
-Action:		match
-Mandatory:	false
-```
-```
-Var in:		destination_number
-Var out:	destination_number
-Pattern:	^(%d+)$
-Replacement:	+49<Ortskennzahl ohne 0>%1
+Pattern:	^([1-9]%d+)$
+Replacement:	49<Ortsvorwahl ohne 0>%1
 Action:		match
 Mandatory:	false
 ```
@@ -127,17 +103,17 @@ Mandatory:	false
 Var in:		destination_number
 Var out:	destination_number
 Pattern:	^+(%d+)$
-Replacement:	%1
+Replacement:	+%1
 Action:		match
 Mandatory:	false
 ```
 ```
 Var in:		val:caller_id_numbers 
 Var out:	caller_id_number
-Pattern:	^%+(49.+)$
+Pattern:	^+(49%d+)$
 Replacement:	%1
 Action:		set
-Mandatory:	true
+Mandatory:	false
 ```
 ###Wichtig!
 Damit die Änderungen aktiv werden, muss freeswitch mit folgendem Befehl neu gestartet werden (ein reload genügt offenbar nicht):
