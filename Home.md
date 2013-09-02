@@ -43,3 +43,4 @@
 0. [[rake-und-rails-im-System-benutzen|rake-und-rails-im-System-benutzen]]
 0. [[Music-on-Hold]]
 0. [[Benachrichtigungen anpassen|Benachrichtigungen-anpassen]]
+0. [[Hotdesking]]
