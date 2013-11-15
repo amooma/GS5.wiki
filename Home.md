@@ -24,7 +24,8 @@
     0. [[HLkomm|HLkomm]]
 
 0. [[Mediagateways|6.-Mediagateways]]
-    0. [[Berofix|1.-Berofix]]
+    0. [[Berofix 5.0|1.-Berofix]]
+    0. [[Berofix 5.1|1.-Berofix-5.1]]
     0. [[Patton Smartnode|Patton Smartnode]]
 
 
