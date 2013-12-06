@@ -7,6 +7,7 @@
 0. [[Provisioning-konfigurieren|2.-Provisioning-konfigurieren]]
 0. [[Snom|Snom]]
     0. [[Probleme-beim-Reset-von-Snom-Telefonen|Probleme-beim-Reset-von-Snom-Telefonen]]
+    0. [[Anruf-Weiterleitung-bei-Snom|Anruf-Weiterleitung-bei-Snom]
 
 ### [[☰|4.-Routing]] 4. Routing
 0. [[Rufnummern|1.-Rufnummern]]
