@@ -9,6 +9,7 @@
     0. [[Probleme-beim-Reset-von-Snom-Telefonen|Probleme-beim-Reset-von-Snom-Telefonen]]
     0. [[Anruf-Weiterleitung-bei-Snom|Anruf-Weiterleitung-bei-Snom]
 
+
 ### [[☰|4.-Routing]] 4. Routing
 0. [[Rufnummern|1.-Rufnummern]]
 0. [[Routing-Grundlagen|2.-Routing-Grundlagen]]
