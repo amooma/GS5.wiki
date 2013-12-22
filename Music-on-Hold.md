@@ -18,7 +18,7 @@ Derzeit gibt es in GS 5.1 keine Upload-GUI. Mittels scp können aber weitere Dat
 scp <Vollständiger Pfad der lokalen Datei> gsmaster@<IP oder Domainname des GS5>:<Zielpfad ohne Dateiname>
 ```
 ###Wichtig
-Danach mit folgendem Behel den FreeSwitch neu starten:
+Danach mit folgendem Befehl den FreeSwitch neu starten:
 ```
 sudo /etc/init.d/freeswitch restart
 ```
