@@ -14,6 +14,16 @@ Die Einstellungen werden direkt im GUI unter ab GS5.1.2 unter Gatewayeinstellung
 |auth_source   |sip_from_host|
 |auth_pattern  |^{IP-Adresse des Smartnode}|
 |number_source |sip_to_user|
+*** Einstellungen Patton Smartnode 4554
+|Name          |Value                       |
+|--------------+----------------------------|
+|send_ringing_to_gateways |true |
+|caller-id-in-from |true |
+*** Routenbeispiel
+Hängt von der Konfiguration der Patton ab!!
+| Var in  |Var out  |Pattern  |Replacement |Action   |Mandatory|
+|---------|---------|---------|------------|---------|---------|
+|val:caller_id_numbers | caller_id_number | ^+49(%d+)$| 0%1 | set | true|
 
 ** Einstellungen im SmartNode
 Im Beispiel wurde ein SmartNode 4638 mit der Softwareversion R5.2 2009-01-14 H323 SIP BRI verwendet.
@@ -223,4 +233,3 @@ port bri 0 4
 port bri 0 4
   shutdown
 #+END_EXAMPLE 
-
