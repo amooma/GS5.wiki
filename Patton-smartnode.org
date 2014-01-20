@@ -19,7 +19,7 @@ Die Einstellungen werden direkt im GUI unter ab GS5.1.2 unter Gatewayeinstellung
 |--------------+----------------------------|
 |send_ringing_to_gateways |true |
 |caller-id-in-from |true |
-*** Routenbeispiel
+*** Outbound Routenbeispiel
 Hängt von der Konfiguration der Patton ab!!
 | Var in  |Var out  |Pattern  |Replacement |Action   |Mandatory|
 |---------|---------|---------|------------|---------|---------|
