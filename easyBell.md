@@ -15,6 +15,15 @@ auth_pattern: ^gatewayX$
 number_source: sip_to_user
 contact: +49TTTTTTTTTT
 ```
+Ersetzungen:
+
+TTTTTTTTTT = Easybell-Telefonnummer mit Ortsvorwahl ohne Null, z.B 8932168 (für 08932168)
+
+PPPPPPPPPPPPPP = Easybell-Passwort
+
+X = Nummer des eingerichteten Gateways, z.B. ^gateway1$
+
+Wichtig! Gatewayeinstellung "contact" muss noch extra auf die Zielnummer gesetzt werden, da der Provider das Ziel nicht im Request mitschickt!
 
 ### Gateway Parameter
 
@@ -28,9 +37,3 @@ from-domain: sip.easybell.de
 Ersetzungen:
 
 TTTTTTTTTT = Easybell-Telefonnummer mit Ortsvorwahl ohne Null, z.B 8932168 (für 08932168)
-
-PPPPPPPPPPPPPP = Easybell-Passwort
-
-X = Nummer des eingerichteten Gateways, z.B. ^gateway1$
-
-Wichtig! Gatewayeinstellung "contact" muss noch extra auf die Zielnummer gesetzt werden, da der Provider das Ziel nicht im Request mitschickt!
