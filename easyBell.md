@@ -2,7 +2,7 @@ Konfiguration wie [Sipgate](https://github.com/amooma/GS5/wiki/Sipgate), jedoch 
 
 # Gemeinschaft 5.1
 
-### Gateway Einstellungen
+## Gateway Einstellungen
 
 ![](http://abload.de/img/03-02-201401-39-40vzoqi.jpg)
 
@@ -22,7 +22,7 @@ X = Nummer des eingerichteten Gateways, z.B. ^gateway1$
 
 **Wichtig: Gatewayeinstellung "contact" muss noch extra auf die Zielnummer gesetzt werden, da der Provider das Ziel nicht im Request mitschickt!**
 
-### Gateway Parameter
+## Gateway Parameter
 
 ![](http://abload.de/img/03-02-201401-42-167ur8c.jpg)
 
