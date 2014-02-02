@@ -15,7 +15,7 @@ auth_pattern: ^gatewayX$
 number_source: sip_to_user
 contact: +49TTTTTTTTTT
 ```
-Ersetzungen:   
+***Ersetzungen:***   
 TTTTTTTTTT = Easybell-Telefonnummer mit Ortsvorwahl ohne Null, z.B 8932168 (für 08932168)   
 PPPPPPPPPPPPPP = Easybell-Passwort   
 X = Nummer des eingerichteten Gateways, z.B. ^gateway1$
@@ -31,5 +31,5 @@ from-user: 0049TTTTTTTTTT
 from-domain: sip.easybell.de
 ```
 
-Ersetzungen:   
+***Ersetzungen:***   
 TTTTTTTTTT = Easybell-Telefonnummer mit Ortsvorwahl ohne Null, z.B 8932168 (für 08932168)
