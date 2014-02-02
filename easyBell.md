@@ -3,6 +3,9 @@ Konfiguration wie [Sipgate](https://github.com/amooma/GS5/wiki/Sipgate), jedoch 
 # Gemeinschaft 5.1
 
 ### Gateway Einstellungen
+
+![](http://img258.imagevenue.com/img.php?image=302020853_03_02_201401_39_40_122_85lo.jpg)
+
 ```
 domain: sip.easybell.de
 username: 0049TTTTTTTTTT
@@ -14,6 +17,9 @@ contact: +49TTTTTTTTTT
 ```
 
 ### Gateway Parameter
+
+![](http://img105.imagevenue.com/img.php?image=302022550_03_02_201401_42_16_122_154lo.jpg)
+
 ```
 from-domain: sip.easybell.de
 from-user: 0049TTTTTTTTTT
