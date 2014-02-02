@@ -21,7 +21,7 @@ from-user: 0049TTTTTTTTTT
 
 Ersetzungen:
 
-TTTTTTTTTT = Easybell-Telefonnummer mit Ortsvorwahl
+TTTTTTTTTT = Easybell-Telefonnummer mit Ortsvorwahl ohne Null, z.B 8932168 (für 08932168)
 
 PPPPPPPPPPPPPP = Easybell-Passwort
 
