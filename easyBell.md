@@ -4,7 +4,7 @@ Konfiguration wie [Sipgate](https://github.com/amooma/GS5/wiki/Sipgate), jedoch 
 
 ### Gateway Einstellungen
 
-![](http://img258.imagevenue.com/aAfkjfp01fo1i-26115/loc85/302020853_03_02_201401_39_40_122_85lo.jpg)
+![](http://abload.de/img/03-02-201401-39-40vzoqi.jpg)
 
 ```
 domain: sip.easybell.de
@@ -18,7 +18,7 @@ contact: +49TTTTTTTTTT
 
 ### Gateway Parameter
 
-![](http://img105.imagevenue.com/aAfkjfp01fo1i-12154/loc154/302022550_03_02_201401_42_16_122_154lo.jpg)
+![](http://abload.de/img/03-02-201401-42-167ur8c.jpg)
 
 ```
 from-user: 0049TTTTTTTTTT
