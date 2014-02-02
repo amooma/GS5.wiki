@@ -12,5 +12,8 @@
     0. [[Sipgate|Sipgate]]
     0. [[Telekom|Telekom]]
     0. [[dus.net|dus.net]]
+    0. [[HLkomm|HLkomm]]
+    0. [[easybell|easybell]]
 0. [[Mediagateways|6.-Mediagateways]]
     0. [[Berofix|1.-Berofix]]
+    0. [[Patton Smartnode|Patton Smartnode]]
