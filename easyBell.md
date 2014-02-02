@@ -2,7 +2,7 @@ Konfiguration wie [Sipgate](https://github.com/amooma/GS5/wiki/Sipgate), jedoch 
 
 # Gemeinschaft 5.1
 
-### Gateway Konfiguration
+### Gateway Einstellungen
 ```
 domain: sip.easybell.de
 username: 0049TTTTTTTTTT
@@ -10,7 +10,15 @@ password: PPPPPPPPPPPPPP
 auth_source: sip_gateway
 auth_pattern: ^gatewayX$
 number_source: sip_to_user
+contact: +49TTTTTTTTTT
 ```
+
+### Gateway Parameter
+```
+from-domain: sip.easybell.de
+from-user: 0049TTTTTTTTTT
+```
+
 Ersetzungen:
 
 TTTTTTTTTT = Easybell-Telefonnummer mit Ortsvorwahl
