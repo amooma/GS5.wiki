@@ -1,10 +1,10 @@
 Datei- und Ordnerstruktur für deutsche Version
 
-0. [Allgemeines](#1-allgemeines)
+1. [Allgemeines](#1-allgemeines)
 
-1. [Gemeinschaft GS 5.1.2](#2-gemeinschaft-gs-512)
+2. [Gemeinschaft GS 5.1.2](#2-gemeinschaft-gs-512)
 
-2. [Gemeinschaft GS 5.2-beta4-develop](#3-gemeinschaft-gs-52-beta4-develop)
+3. [Gemeinschaft GS 5.2-beta4-develop](#3-gemeinschaft-gs-52-beta4-develop)
 
 ### 1. Allgemeines
 
