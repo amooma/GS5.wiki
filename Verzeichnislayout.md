@@ -1,4 +1,4 @@
-Datei- und Ordnerstruktur für deutsche Version
+Ordnerstruktur für deutsche Version
 
 1. [Allgemeines](#1-allgemeines)
 
