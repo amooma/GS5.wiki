@@ -1,3 +1,5 @@
+**Weitere Wiki-Seiten, die noch nicht in das unten stehende Inhaltsverzeichnis einsortiert wurden, befinden sich unter [Pages](https://github.com/amooma/GS5/wiki/_pages).**
+
 ### [[☰|1.-Installation]] 1. Installation
 0. [[Installationsbeschreibung|Installationsbeschreibung]]
 0. [[Root-Login|Root-Login]]
