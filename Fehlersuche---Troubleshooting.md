@@ -1,4 +1,3 @@
-
 ## Probleme bei SIP oder RTP Verbindungen
 
 Mit einem SSH-Fernzugriffsprogramm auf eine Serverkonsole zugreifen.
@@ -33,6 +32,12 @@ Logdatei Liveansicht:
 
 (Beides in einem: `fs_cli -l 7` )
 
+Außerdem: `console loglevel 7`
+
+Liste der verschiedenen Loglevel:
+
+0 "CONSOLE", 1 "ALERT", 2 "CRIT", 3 "ERR", 4 "WARNING", 5 "NOTICE", 6 "INFO", 7 "DEBUG"
+
 * Erwetertes Troubleshooting / Debugging:
 
 [http://wiki.freeswitch.org/wiki/Troubleshooting_Freeswitch](http://wiki.freeswitch.org/wiki/Troubleshooting_Freeswitch)
@@ -60,7 +65,7 @@ Hilfreich während Test- und Versuchsphasen, wenn Telefone wegen Fehlkonfigurati
 
 * Blacklist:
 Die Daten der [SIP - Perimeter Firewall](https://github.com/amooma/GS5/wiki/SIP-Perimeter-Firewall) werden zweigeteilt abgespeichert:
-Einmal in der Datenbank und zweitens in der Datei:
+Einmal in der Datenbank und zweitens die wirksam geblacklisteten IPs in der Datei:
 
 `sudo nano /var/opt/gemeinschaft/firewall/blacklist`
 
