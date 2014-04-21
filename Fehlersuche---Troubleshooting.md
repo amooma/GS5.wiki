@@ -38,7 +38,7 @@ Liste der verschiedenen Loglevel:
 
 0 "CONSOLE", 1 "ALERT", 2 "CRIT", 3 "ERR", 4 "WARNING", 5 "NOTICE", 6 "INFO", 7 "DEBUG"
 
-* Erwetertes Troubleshooting / Debugging:
+* Erweitertes Troubleshooting / Debugging:
 
 [http://wiki.freeswitch.org/wiki/Troubleshooting_Freeswitch](http://wiki.freeswitch.org/wiki/Troubleshooting_Freeswitch)
 
