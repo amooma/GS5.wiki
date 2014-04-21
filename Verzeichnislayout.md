@@ -10,7 +10,7 @@ Datei- und Ordnerstruktur für deutsche Version
 
 Das Hauptverzeichnis von GEMEINSCHAFT 5 liegt in `/opt/`.
 
-Von dort aus sind auch fast alle außerhalb liegenden Verzeichnisse per Softlink verlinkt. (Siehe `->` in der Ordnerstruktur.)
+Von dort aus sind auch fast alle wichtigen außerhalb liegenden Verzeichnisse per Softlink verlinkt. (Siehe `->` in der Ordnerstruktur.)
 
 Folgende weitere Dateien/Verzeichnisse spielen eine Rolle:
 
