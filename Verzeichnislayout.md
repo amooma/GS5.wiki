@@ -345,8 +345,6 @@ Folgende weitere Dateien/Verzeichnisse spielen eine Rolle:
             ├── bin
             └── share
                 └── mibs
-
-575 directories
 ```
 
 
@@ -700,5 +698,4 @@ Folgende weitere Dateien/Verzeichnisse spielen eine Rolle:
                         └── apt
                             └── sources.list.d
 
-1180 directories
 ```
