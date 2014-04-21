@@ -1,10 +1,41 @@
 Datei- und Ordnerstruktur für deutsche Version
 
-1. [Gemeinschaft GS 5.1.2](#gemeinschaft-gs-512)
+0. [Allgemeines](#1-allgemeines)
 
-2. [Gemeinschaft GS 5.2-beta4-develop](#gemeinschaft-gs-52-beta4-develop)
+1. [Gemeinschaft GS 5.1.2](#2-gemeinschaft-gs-512)
 
-### GEMEINSCHAFT GS 5.1.2
+2. [Gemeinschaft GS 5.2-beta4-develop](#3-gemeinschaft-gs-52-beta4-develop)
+
+### 1. Allgemeines
+
+Das Hauptverzeichnis von GEMEINSCHAFT 5 liegt in `/opt/`.
+
+Von dort aus sind auch fast alle außerhalb liegenden Verzeichnisse per Softlink verlinkt. (Siehe `->` in der Ordnerstruktur.)
+
+Folgende weitere Dateien/Verzeichnisse spielen eine Rolle:
+
+* Backups: `/var/backups/GS5/`, z.B.: `/var/backups/GS5/GS5-backup-2014.03.22.21.07.29.tar.gz`
+
+* FreeSWITCH Logdatei: `/var/log/freeswitch/freeswitch.log`
+
+* Located under the {freeswitch_installation}/log/ directory. This file is how the FreeSWITCH pre-processor compiles your {freeswitch_installation}/conf/* files together. This file is a great place to start when troubleshooting XML and/or configuration issues. You could replace your freeswitch.xml file with this one if necessary for testing and troubleshooting.<br>
+`/var/log/freeswitch/freeswitch.xml.fsxml`
+
+* Log z.B. über Backups:
+`/var/log/gemeinschaft/delayed_job.log` oder `/var/log/gemeinschaft/delayed_job.log.1`
+
+
+* Log z.B. über Fehler im Templatesystem (Fehler in den Webseiten):<br>
+`/var/log/gemeinschaft/development.log` oder `/var/log/gemeinschaft/development.log.1`<br>
+`/var/log/gemeinschaft/production.log` oder `/var/log/gemeinschaft/production.log.1`
+
+* Log der Firewall: `/var/log/shorewall-init.log` und `/var/log/shorewall6-init.log`
+
+
+* Log des **MonAMI Asterisk Manger Interface Emulator**, z.B. für [TAPI](https://github.com/amooma/GS5/wiki/TAPI):  `/var/log/mon-ami/`
+
+
+### 2. GEMEINSCHAFT GS 5.1.2
 
 `tree -d /opt/`
 
@@ -592,7 +623,7 @@ Datei- und Ordnerstruktur für deutsche Version
 
 ***
 
-### GEMEINSCHAFT GS 5.2-beta4-develop
+### 3. GEMEINSCHAFT GS 5.2-beta4-develop
 
 `tree -d /opt/`
 
