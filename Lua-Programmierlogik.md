@@ -1,5 +1,6 @@
 Die Programmierlogik und damit das Verhalten von Gemeinschaft 5 ist in der Scriptsprache Lua verfasst.
 
+### Lua Allgemein
 Die offizielle Webseite der Scriptsprache Lua befindet sich hier:<br>
 [http://www.lua.org/](http://www.lua.org/)
 
@@ -12,9 +13,18 @@ Eine sehr gute deutsche Version der Dokumentation befindet sich hier:
 [http://lua.coders-online.net/](http://lua.coders-online.net/)<br>
 (Derzeit umfasst die deutsche Version nur Lua Version 5.1. Stand 05.2014)
 
+### Lua in FreeSWITCH
+Gemeinschaft 5 basiert auf FreeSWITCH.
+
+Dokumentation des FreeSWITCH Lua Moduls:<br>
+[https://wiki.freeswitch.org/wiki/Mod_lua](https://wiki.freeswitch.org/wiki/Mod_lua)
+
+Lua Programmierbeispiel: Interactive Voice Response / Sprachdialogsystem:<br>
+[http://wiki.freeswitch.org/wiki/Lua_Welcome_IVR_Example](http://wiki.freeswitch.org/wiki/Lua_Welcome_IVR_Example)
 
 ***
-In Gemeinschaft 5.1.2 liegen diese Sripte unter /opt/freeswitch/scripts/
+### Datei- und Verzeichnisbaum der Lua Scripte in GS 5.1.2
+In Gemeinschaft 5.1.2 liegen diese Sripte unter `/opt/freeswitch/scripts/`:
 
 ```
 /opt/freeswitch/scripts
