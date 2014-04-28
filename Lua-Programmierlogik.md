@@ -14,7 +14,7 @@ Eine sehr gute deutsche Version der Dokumentation befindet sich hier:
 
 
 ***
-In Gemeinschaft 5.1.2 liegen diese Sripts unter /opt/freeswitch/scripts/
+In Gemeinschaft 5.1.2 liegen diese Sripte unter /opt/freeswitch/scripts/
 
 ```
 /opt/freeswitch/scripts
