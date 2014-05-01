@@ -71,7 +71,7 @@ Einmal in der Datenbank und zweitens die wirksam geblacklisteten IPs in der Date
 
 ### Weitere hilfreiche Befehle
 
-* "dummes" Serverprogramm starten, was anstelle von FreeSWITCH auf UDP-Port 5060 hört und einfach nur eingehende Pakete anzeigt (vorher `service freeswitch stop`):
+* "dummes" Serverprogramm starten, was anstelle von FreeSWITCH auf UDP-Port 5060 hört und einfach nur eingehende Pakete anzeigt (vorher `sudo service freeswitch stop`):
 
 `sudo nc -lup 5060`
 
