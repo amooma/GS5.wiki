@@ -12,36 +12,26 @@ PuTTY kann so konfiguriert werden, dass es nicht automatisch weiter scrollt wenn
 
 #### Logdatei freeswitch.log ansehen:
 
-Logdatei mit Texteditor nano öffnen:
-
+* Logdatei mit Texteditor nano öffnen:<br>
 `nano /var/log/freeswitch/freeswitch.log`
 
-Logdatei Liveansicht:
-
-`tail -f -n 100 /var/log/freeswitch/freeswitch.log`
+* Logdatei Liveansicht:<br>
+`tail -f -n 100 /var/log/freeswitch/freeswitch.log`<br>
 (zeigt live die 100 letzten Zeilen in der Logdatei an)
 
 
 #### FreeSWITCH Konsole debugging:
 
-* Meldungen beobachten:
-
-`fs_cli`
-
-`fsctl loglevel 7`
-
-(Beides in einem: `fs_cli -l 7` )
-
-Außerdem: `console loglevel 7`
-
-Liste der verschiedenen Loglevel:
-
+* Meldungen beobachten:<br>
+`fs_cli`<br>
+`fsctl loglevel 7`<br><br>
+(Beides in einem: `fs_cli -l 7` )<br><br>
+Außerdem: `console loglevel 7`<br>
+Liste der verschiedenen Loglevel:<br>
 0 "CONSOLE", 1 "ALERT", 2 "CRIT", 3 "ERR", 4 "WARNING", 5 "NOTICE", 6 "INFO", 7 "DEBUG"
 
-* Erweitertes Troubleshooting / Debugging:
-
-[http://wiki.freeswitch.org/wiki/Troubleshooting_Freeswitch](http://wiki.freeswitch.org/wiki/Troubleshooting_Freeswitch)
-
+* Erweitertes Troubleshooting / Debugging:<br>
+[http://wiki.freeswitch.org/wiki/Troubleshooting_Freeswitch](http://wiki.freeswitch.org/wiki/Troubleshooting_Freeswitch)<br>
 [http://wiki.freeswitch.org/wiki/Debugging_Freeswitch](http://wiki.freeswitch.org/wiki/Debugging_Freeswitch)
 
 ### Trace der SIP-Pakete beobachten:
@@ -52,42 +42,35 @@ oder mit Paketinhalt:
 
 `sudo tcpdump -i eth0  port 5060 -v`
 
-### [SIP - Perimeter Firewall](https://github.com/amooma/GS5/wiki/SIP-Perimeter-Firewall) abschalten (shorewall)
+### [SIP - Perimeter Firewall](#SIP-Perimeter-Firewall) abschalten (shorewall)
 Hilfreich während Test- und Versuchsphasen, wenn Telefone wegen Fehlkonfigurationen schnell mal auf der Blacklist landen.
 
-* temporär:
-
+* temporär:<br>
 `sudo service shorewall stop`
 
-* permanent: z.B.: 
-
+* permanent: z.B.:<br>
 `sudo nano /etc/shorewall/shorewall.conf` gleich am Anfang den Parameter STARTUP_ENABLED auf NO setzen
 
-* Blacklist:
+* Blacklist:<br>
 Die Daten der [SIP - Perimeter Firewall](https://github.com/amooma/GS5/wiki/SIP-Perimeter-Firewall) werden zweigeteilt abgespeichert:
-Einmal in der Datenbank und zweitens die wirksam geblacklisteten IPs in der Datei:
-
+Einmal in der Datenbank und zweitens die wirksam geblacklisteten IPs in der Datei:<br><br>
 `sudo nano /var/opt/gemeinschaft/firewall/blacklist`
 
 ### Weitere hilfreiche Befehle
 
-* "dummes" Serverprogramm starten, was anstelle von FreeSWITCH auf UDP-Port 5060 hört und einfach nur eingehende Pakete anzeigt (vorher `sudo service freeswitch stop`):
-
+* "dummes" Serverprogramm starten, was anstelle von FreeSWITCH auf UDP-Port 5060 hört und einfach nur eingehende Pakete anzeigt (vorher `sudo service freeswitch stop`):<br><br>
 `sudo nc -lup 5060`
-
-* aktuell laufende Netzwerkverbindungen:
-
+<br>
+* aktuell laufende Netzwerkverbindungen:<br><br>
 `sudo lsof -i`
-
+<br>
 
 Um z.B. zu überprüfen ob alle Serverdienste auf der gewünschten Netzwerkkarte laufen/an die richtige IP gebunden sind:
 
-* Active Internet connections (only servers) - IP und Port aufgelöst:
-
+* Active Internet connections (only servers) - IP und Port aufgelöst:<br><br>
 `sudo netstat -lptu`
 
-* Active Internet connections (only servers) - IP und Port numerisch:
-
+* Active Internet connections (only servers) - IP und Port numerisch:<br><br>
 `sudo netstat -tulpn`
 
 ### Dateisystem durchforsten und GEMEINSCHAFT verstehen lernen:
