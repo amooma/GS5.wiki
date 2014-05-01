@@ -42,7 +42,7 @@ oder mit Paketinhalt:
 
 `sudo tcpdump -i eth0  port 5060 -v`
 
-### [SIP - Perimeter Firewall](#SIP-Perimeter-Firewall) abschalten (shorewall)
+### [SIP - Perimeter Firewall](https://github.com/amooma/GS5/wiki/SIP-Perimeter-Firewall) abschalten (shorewall)
 Hilfreich während Test- und Versuchsphasen, wenn Telefone wegen Fehlkonfigurationen schnell mal auf der Blacklist landen.
 
 * temporär:<br>
