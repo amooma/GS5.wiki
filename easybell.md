@@ -39,6 +39,8 @@ Diese Einstellungen sind mit "clip -no-screening" und einem 10er Rufnummernblock
 
 ### Gateway Einstellungen
 ![](http://abload.de/img/easybell_gatewayshimn.png)
+
+auth_pattern – Ziffer muss der ID des Trunk entsprechen. 
 ### Gateway Parameter
 ![](http://abload.de/img/easybell_gateway_paraz1yxd.png)
 ### Inbound Filter
