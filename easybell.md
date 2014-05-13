@@ -38,11 +38,11 @@ TTTTTTTTTT = Easybell-Telefonnummer mit Ortsvorwahl ohne Null, z.B 8932168 (für
 Diese Einstellungen sind mit "clip -no-screening" und einem 10er Rufnummernblock im Trunk-Modus getestet.
 
 ### Gateway Einstellungen
-
+![](http://abload.de/img/easybell_gatewayshimn.png)
 ### Gateway Parameter
-
+![](http://abload.de/img/easybell_gateway_paraz1yxd.png)
 ### Inbound Filter
-
+![](http://abload.de/img/easybell_inboundjmz46.png)
 ### Outbound Filter
-
+![](http://abload.de/img/easybell_outboundawk9w.png)
 Eventuell gibt es einen einfacheren Weg die caller_id_name gleich der caller_id_number zu setzten.
