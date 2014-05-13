@@ -1,8 +1,8 @@
 Konfiguration wie [Sipgate](https://github.com/amooma/GS5/wiki/Sipgate), jedoch mit Host sip.easybell.de.
 
 # Gemeinschaft 5.1
-
-## Gateway Einstellungen
+## Privatkunden Tarife (Eine Rufnummer)
+### Gateway Einstellungen
 
 ![](http://abload.de/img/03-02-201401-39-40vzoqi.jpg)
 
@@ -22,7 +22,7 @@ X = Nummer des eingerichteten Gateways, z.B. ^gateway1$
 
 **Wichtig: Gatewayeinstellung "contact" muss noch extra auf die Zielnummer gesetzt werden, da der Provider das Ziel nicht im Request mitschickt!**
 
-## Gateway Parameter
+### Gateway Parameter
 
 ![](http://abload.de/img/03-02-201401-42-167ur8c.jpg)
 
@@ -33,3 +33,16 @@ from-domain: sip.easybell.de
 
 ***Ersetzungen:***   
 TTTTTTTTTT = Easybell-Telefonnummer mit Ortsvorwahl ohne Null, z.B 8932168 (für 08932168)
+
+## Business Tarife (Rufnummernblock)
+Diese Einstellungen sind mit "clip -no-screening" und einem 10er Rufnummernblock im Trunk-Modus getestet.
+
+### Gateway Einstellungen
+
+### Gateway Parameter
+
+### Inbound Filter
+
+### Outbound Filter
+
+Eventuell gibt es einen einfacheren Weg die caller_id_name gleich der caller_id_number zu setzten.
