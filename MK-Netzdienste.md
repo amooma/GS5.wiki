@@ -1,7 +1,7 @@
 # Gemeinschaft 5.1
 
 ### Gateway Konfiguration
-#### MK-Trunk
+#### MK-VoiceConnect
 ```
 <gateway description="MK" identifier="gateway1" inbound="true" name="MK" outbound="true" technology="sip">
     <gateway_settings count="7">
