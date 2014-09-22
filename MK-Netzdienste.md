@@ -40,10 +40,11 @@
     </call_routes>
 </gateway>
 ```
-Bei Problemen mit dem Ringing der Endgeräte:
-in der Datei
+Bei Problemen mit dem Ringing der Endgeräte muss in der Datei
+
 /opt/GS5/misc/freeswitch/scripts/dialplan/dialplan.lua
-in die Zeile 41 folgenden Eintrag ergänzen:
+
+in Zeile 41 folgender Eintrag ergänzt werden:
 
 self.caller:set_variable('ignore_early_media', 'ring_ready');
 
