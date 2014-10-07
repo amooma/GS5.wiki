@@ -42,7 +42,7 @@
 ```
 Bei Problemen mit dem Ringing der Endgeräte muss in der Datei
 /opt/GS5/misc/freeswitch/scripts/dialplan/dialplan.lua
-in Zeile 41 folgender Eintrag ergänzt werden:
+in Zeile 813 folgender Eintrag ergänzt werden:
 <p>self.caller:set_variable('ignore_early_media', 'ring_ready'); </p>
 
 Eine Anleitung für die Einrichtung kann auch direkt in unserem Kundenportal heruntergeladen werden.
