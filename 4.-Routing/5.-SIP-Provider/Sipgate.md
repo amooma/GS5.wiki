@@ -97,7 +97,7 @@ extension = {sip_to_user}
 
 # Gemeinschaft 5.2
 
-In der Version GS 5.3 werden keine Konfigurationsdateien mehr editiert, sondern es können alle Einstellungen über die GUI vorgenommen werden. Ich gehe in der folgenden Anleitung von einem "frischen" System aus, auf dem bisher lediglich die Grundeinstellungen wie Firma etc. vorgenommen wurden.
+In der Version GS 5.2 werden keine Konfigurationsdateien mehr editiert, sondern es können alle Einstellungen über die GUI vorgenommen werden. Ich gehe in der folgenden Anleitung von einem "frischen" System aus, auf dem bisher lediglich die Grundeinstellungen wie Firma etc. vorgenommen wurden.
 Sollte das Setup für die von Sipgate angebotene 30-tägige Testphase genutzt werden so muss unbedingt die lokale Vorwahl auf 221 gesetzt werden (die Test-Nummern von Sipgate sind aus dem Ortsnetz Düsseldorf).
 
 ### Gateway Konfiguration
