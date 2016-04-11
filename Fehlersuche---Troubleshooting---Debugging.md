@@ -82,3 +82,14 @@ Visuellen Dateimanager Midnight Commander installieren (beide Befehle ausführen
 `sudo apt-get install mc`
 
 Starten von Midnight Commander per Eingabe von `mc`. In einem SSH-Terminal gibt es sogar Mausunterstützung.
+
+
+### Debugging
+
+Production images use lower debugging and logging settings to avoid too big logfiles. Additionally only static Ruby assets are used, dynamic creation is turned off for performance reasons. You may use command gs-change-state.sh to switch between development and production logging/debugging settings. The script will change settings for:
+
+    Gemeinschaft Ruby/Rails scripts
+    monAMI
+    Apache2 Passenger
+    FreeSwitch
+    Cron
