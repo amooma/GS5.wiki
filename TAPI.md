@@ -6,7 +6,7 @@ Für einen Test kann man den Service mittels "Service mon_ami start" ausführen.
 
 Dann benötigt man noch eine TAPI für Asterisk.
 
-Ein User berichtet das er die kommerzielle Software von www.xtelsio.de verwendet. 
+Ein User berichtet das er die kommerzielle Software von www.xtelsio.de verwendet (30 Tage kostenlos). 
 (Das es hier keine anderen Erfahrungsberichte über OpenSource TAPI Varianten gibt, sollte der Verweis hier drinbleiben.)
 Diese Software wie beschrieben installieren.
 Bei der Konfiguration der "xtelsio TAPI for Asterisk" beim Punkt _Asterisk Server_ unter _Verbindung_ den Server Typ "Asterisk Manager Proxy" und bei Authentifizierung "-" auswählen. 
