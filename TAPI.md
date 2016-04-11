@@ -2,7 +2,29 @@ Getestet mit GS5.2 Beta3
 
 Der Service **mon_ami** (MonAMI - Asterisk Manger Interface Emulator (mon_AMI (geschrieben in Python)) muss gestartet sein. 
 Installiert wird das System-Add-On mittels `sudo gs-addon install mon-ami`, deinstalliert mit `sudo gs-addon remove mon-ami`.
-Für einen Test kann man den Service mittels `service mon_ami start` ausführen.
+Für einen Test kann man den Service mittels `sudo service mon_ami start` ausführen (nach der Installation wird der Dienst automatisch gestartet).
+
+Die Installation läuft folgendermaßen ab:
+
+`sudo gs-addon install mon-ami`
+`[sudo] password for gsmaster:`
+`***    ------------------------------------------------------------------`
+`***     GEMEINSCHAFT SYSTEM ADD-ON MANAGEMENT v1.1.0`
+`***     Base System Build: #1303251159`
+`***    ------------------------------------------------------------------`
+
+`Starting installation of add-on 'mon-ami' version 1.0.0 ...`
+
+`update-rc.d: using dependency based boot sequencing`
+`[ ok ] Starting MonAMI Asterisk Manger Interface Emulator: mon_ami.`
+
+
+`***    ------------------------------------------------------------------`
+`***     Add-on 'mon-ami' was INSTALLED SUCCESSFULLY!`
+`***    ------------------------------------------------------------------`
+
+
+
 
 Dann benötigt man noch eine TAPI für Asterisk.
 
