@@ -13,7 +13,10 @@ Bei der Konfiguration der "xtelsio TAPI for Asterisk" beim Punkt _Asterisk Serve
 
 Das war alles.
 
+Die Logdatei des **MonAMI Asterisk Manger Interface Emulator** befindet sich hier:  `/var/log/mon-ami/`
+
 Siehe auch: 
+
 * [http://das-asterisk-buch.de/1.6/asterisk-manager-api.html](http://das-asterisk-buch.de/1.6/asterisk-manager-api.html)
 * [https://github.com/amooma/GS5/wiki/System-Add-Ons](https://github.com/amooma/GS5/wiki/System-Add-Ons)
 * [https://github.com/amooma/GS5/tree/master/misc/mon_ami](https://github.com/amooma/GS5/tree/master/misc/mon_ami)
