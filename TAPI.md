@@ -6,22 +6,22 @@ Für einen Test kann man den Service mittels `sudo service mon_ami start` ausfü
 
 Die Installation läuft folgendermaßen ab:
 
-`sudo gs-addon install mon-ami`
-`[sudo] password for gsmaster:`
-`***    ------------------------------------------------------------------`
-`***     GEMEINSCHAFT SYSTEM ADD-ON MANAGEMENT v1.1.0`
-`***     Base System Build: #1303251159`
-`***    ------------------------------------------------------------------`
+> `sudo gs-addon install mon-ami`                        
+> `[sudo] password for gsmaster:`                           
+> `***    ------------------------------------------------------------------`                 
+> `***     GEMEINSCHAFT SYSTEM ADD-ON MANAGEMENT v1.1.0`                                   
+> `***     Base System Build: #1303251159`                             
+> `***    ------------------------------------------------------------------`
 
-`Starting installation of add-on 'mon-ami' version 1.0.0 ...`
+> `Starting installation of add-on 'mon-ami' version 1.0.0 ...`
 
-`update-rc.d: using dependency based boot sequencing`
-`[ ok ] Starting MonAMI Asterisk Manger Interface Emulator: mon_ami.`
+> `update-rc.d: using dependency based boot sequencing`                                
+> `[ ok ] Starting MonAMI Asterisk Manger Interface Emulator: mon_ami.`
 
 
-`***    ------------------------------------------------------------------`
-`***     Add-on 'mon-ami' was INSTALLED SUCCESSFULLY!`
-`***    ------------------------------------------------------------------`
+> `***    ------------------------------------------------------------------`                        
+> `***     Add-on 'mon-ami' was INSTALLED SUCCESSFULLY!`                       
+> `***    ------------------------------------------------------------------`
 
 
 
