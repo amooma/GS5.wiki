@@ -1,7 +1,7 @@
 ## Probleme bei SIP oder RTP Verbindungen
 
 Mit einem SSH-Fernzugriffsprogramm auf eine Serverkonsole zugreifen.
-(z.B. PuTTY für Windows)
+(z.B. PuTTY oder das davon abgewandelte KiTTY für Windows)
 
 Einloggen mit Benutzername `gsmaster` und dem bei der Installation vergebenen Passwort.
 Es können mehrere SSH-Sitzungen gleichzeitig gestartet werden - z.B. um FreeSWITCH Debuglog und SIP-Trace parallel anzusehen.
@@ -55,6 +55,7 @@ Hilfreich während Test- und Versuchsphasen, wenn Telefone wegen Fehlkonfigurati
 Die Daten der [SIP - Perimeter Firewall](https://github.com/amooma/GS5/wiki/SIP-Perimeter-Firewall) werden zweigeteilt abgespeichert:
 Einmal in der Datenbank und zweitens die wirksam geblacklisteten IPs in der Datei:<br><br>
 `sudo nano /var/opt/gemeinschaft/firewall/blacklist`
+Die zugehörige Webseite lautet: http://-GS5-IP-/intruders/
 
 ### Weitere hilfreiche Befehle
 
@@ -72,6 +73,19 @@ Um z.B. zu überprüfen ob alle Serverdienste auf der gewünschten Netzwerkkarte
 
 * Active Internet connections (only servers) - IP und Port numerisch:<br><br>
 `sudo netstat -tulpn`
+
+## Routingprobleme analysieren
+
+### Routentest
+Folgende versteckte Seite hilft beim testen der LUA Regex (Regular Expressions/Regüläre Ausdrücke):
+(Es darf nur eine Regex zutreffen sonst ist scheinbar nicht garantiert welche Route z.B. ein unmittelbarer Folgeanruf nach einem Anruf nimmt.)
+http://-GS5-IP-/call_routes/test?sip_account_id=1&destination_number=%2b491234998877662&routing_table=outbound
+
+### Channel Variablen anzeigen (Interne Datenverwendung bei einem Anruf)
+Dafür:  http://-GS5-IP-/gs_parameters     dump_variables  ->  true
+Dann die _FreeSWITCH Konsole_ aufrufen (siehe oben):  `fs_cli -l 7`
+
+Hinterher sollte der gs_paramter `dump_variables` wieder zurückgesetzt werden.
 
 ### Dateisystem durchforsten und GEMEINSCHAFT verstehen lernen:
 
@@ -93,3 +107,15 @@ Production images use lower debugging and logging settings to avoid too big logf
     Apache2 Passenger
     FreeSwitch
     Cron
+
+### Installtionseinstellungen nachträglich bearbeiten
+ Unter http://-GS5-IP-/tenants/2/edit 
+kann man den: 
+* Tenanten-/Mandentennamen 
+* die -Beschreibung
+* Land
+* Sprache
+* SIP-Domain
+* Absender Sprachnachrichten
+* Absender PIN Änderung
+<br>ändern.
