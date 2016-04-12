@@ -55,7 +55,7 @@ Hilfreich während Test- und Versuchsphasen, wenn Telefone wegen Fehlkonfigurati
 Die Daten der [SIP - Perimeter Firewall](https://github.com/amooma/GS5/wiki/SIP-Perimeter-Firewall) werden zweigeteilt abgespeichert:
 Einmal in der Datenbank und zweitens die wirksam geblacklisteten IPs in der Datei:<br><br>
 `sudo nano /var/opt/gemeinschaft/firewall/blacklist`
-Die zugehörige Webseite lautet: http://-GS5-IP-/intruders/
+Die zugehörige Webseite lautet: `http://-GS5-IP-/intruders/`
 
 ### Weitere hilfreiche Befehle
 
@@ -78,14 +78,20 @@ Um z.B. zu überprüfen ob alle Serverdienste auf der gewünschten Netzwerkkarte
 
 ### Routentest
 Folgende versteckte Seite hilft beim testen der LUA Regex (Regular Expressions/Regüläre Ausdrücke):
-(Es darf nur eine Regex zutreffen sonst ist scheinbar nicht garantiert welche Route z.B. ein unmittelbarer Folgeanruf nach einem Anruf nimmt.)
-http://-GS5-IP-/call_routes/test?sip_account_id=1&destination_number=%2b491234998877662&routing_table=outbound
+(Es darf nur eine Regex zutreffen sonst ist scheinbar nicht garantiert welche Route z.B. ein unmittelbarer Folgeanruf nach einem Anruf nimmt.)<br>
+`http://-GS5-IP-/call_routes/test?sip_account_id=1&destination_number=%2b491234998877662&routing_table=outbound`
 
 ### Channel Variablen anzeigen (Interne Datenverwendung bei einem Anruf)
-Dafür:  http://-GS5-IP-/gs_parameters     dump_variables  ->  true
-Dann die _FreeSWITCH Konsole_ aufrufen (siehe oben):  `fs_cli -l 7`
+Dafür:  `http://-GS5-IP-/gs_parameters`     _dump_variables_  ->  _true_
+<br>Dann die _FreeSWITCH Konsole_ aufrufen (siehe oben):  `fs_cli -l 7`
 
 Hinterher sollte der gs_paramter `dump_variables` wieder zurückgesetzt werden.
+
+Weitere Infos: 
+* [https://wiki.freeswitch.org/wiki/Variable_sip_to_user](https://wiki.freeswitch.org/wiki/Variable_sip_to_user)
+* [https://freeswitch.org/confluence/display/FREESWITCH/Channel+Variables](https://freeswitch.org/confluence/display/FREESWITCH/Channel+Variables)
+* [https://freeswitch.org/confluence/display/FREESWITCH/Variables](https://freeswitch.org/confluence/display/FREESWITCH/Variables)
+
 
 ### Dateisystem durchforsten und GEMEINSCHAFT verstehen lernen:
 
@@ -98,7 +104,7 @@ Visuellen Dateimanager Midnight Commander installieren (beide Befehle ausführen
 Starten von Midnight Commander per Eingabe von `mc`. In einem SSH-Terminal gibt es sogar Mausunterstützung.
 
 
-### Debugging
+## Debugging
 
 Production images use lower debugging and logging settings to avoid too big logfiles. Additionally only static Ruby assets are used, dynamic creation is turned off for performance reasons. You may use command gs-change-state.sh to switch between development and production logging/debugging settings. The script will change settings for:
 
@@ -108,8 +114,8 @@ Production images use lower debugging and logging settings to avoid too big logf
     FreeSwitch
     Cron
 
-### Installtionseinstellungen nachträglich bearbeiten
- Unter http://-GS5-IP-/tenants/2/edit 
+## Installtionseinstellungen nachträglich bearbeiten
+ Unter `http://-GS5-IP-/tenants/2/edit` 
 kann man den: 
 * Tenanten-/Mandentennamen 
 * die -Beschreibung
