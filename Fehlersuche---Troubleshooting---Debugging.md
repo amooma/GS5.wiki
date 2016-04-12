@@ -55,7 +55,7 @@ Hilfreich während Test- und Versuchsphasen, wenn Telefone wegen Fehlkonfigurati
 Die Daten der [SIP - Perimeter Firewall](https://github.com/amooma/GS5/wiki/SIP-Perimeter-Firewall) werden zweigeteilt abgespeichert:
 Einmal in der Datenbank und zweitens die wirksam geblacklisteten IPs in der Datei:<br><br>
 `sudo nano /var/opt/gemeinschaft/firewall/blacklist`
-Die zugehörige Webseite lautet: `http://-GS5-IP-/intruders/`
+<br> Die zugehörige Webseite lautet: `http://-GS5-IP-/intruders/`
 
 ### Weitere hilfreiche Befehle
 
