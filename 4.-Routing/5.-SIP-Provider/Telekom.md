@@ -72,42 +72,41 @@ Folgende Punkte sind wichtig:
 2. Die Extension muss leer sein (weiß nicht genau warum, aber sonst wird bei eingehenden Telefonate die Nummer nicht übermittelt)
 3. Man braucht ein Gateway für jede Nummer
 
-**Update vom 14.5.2020**
+# **Update vom 14.5.2020**
 Um einen Telekom SIP-TRUNK anzuschliessen, musste ich dieses Gateway erstellen:
+
 `<gateway description="Gateway für Telekom VOIP" identifier="gateway5" inbound="true" name="Telekom SIP-Trunk" outbound="true" technology="sip">`
-`<gateway_settings count="6">`
-`<setting class_type="String" description="" name="auth_source" value="sip_gateway"/>`
-`<setting class_type="String" description="" name="auth_pattern" value="^gateway5$"/>`
-`<setting class_type="String" description="" name="domain" value="sip-trunk.telekom.de"/>`
-`<setting class_type="String" description="" name="username" value="XXXXXXXXXXXXXX"/>`
-`<setting class_type="String" description="" name="password" value="ZZZZZZZZZZZZZ"/>`
-`<setting class_type="String" description="" name="number_source" value="sip_to_user"/>`
-`</gateway_settings>`
-`<gateway_parameters count="12">`
-`<parameter class_type="String" description="" name="auth-username" value="YYYYYYYYYYYYYY"/>`
-`<parameter class_type="String" description="" name="proxy" value="reg.sip-trunk.telekom.de"/>`
-`<parameter class_type="String" description="" name="expire-seconds" value="900"/>`
-`<parameter class_type="String" description="" name="caller-id-in-from" value="true"/>`
-`<parameter class_type="String" description="" name="register" value="true"/>`
-`<parameter class_type="String" description="" name="profile" value="gemeinschaft"/>`
-`<parameter class_type="String" description="" name="realm" value="sip-trunk.telekom.de"/>`
-`<parameter class_type="String" description="" name="from-domain" value="sip-trunk.telekom.de"/>`
-`<parameter class_type="String" description="" name="from-user" value="XXXXXXXXXXXXXX"/>`
-`<parameter class_type="String" description="" name="extension" value=""/>`
-`<parameter class_type="String" description="" name="to-user" value="XXXXXXXXX"/>`
-`<parameter class_type="String" description="" name="register-transport" value="tcp"/>`
-`</gateway_parameters>`
-`<call_routes count="1">`
-`<call_route name="default" position="1" routing_table="outbound">`
-`<route_elements count="3">`
-`<route_element action="set" mandatory="false" pattern="" position="1" replacement="wwwwwwwww"`
- `var_in="caller_id_number" var_out="caller_id_number"/>`
-`<route_element action="match" mandatory="false" pattern="^%+49(%d+)$" position="2" replacement="0%1" var_in="destination_number" var_out="destination_number"/>`
-`<route_element action="set" mandatory="false" pattern="" position="3" replacement="wwwwwwwww"`
- `var_in="caller_id_name" var_out="caller_id_name"/>`
-`</route_elements>`
-`</call_route>`
-`</call_routes>`
+	`<gateway_settings count="6">`
+		`<setting class_type="String" description="" name="auth_source" value="sip_gateway"/>`
+		`<setting class_type="String" description="" name="auth_pattern" value="^gateway5$"/>`
+		`<setting class_type="String" description="" name="domain" value="sip-trunk.telekom.de"/>`
+		`<setting class_type="String" description="" name="username" value="XXXXXXXXXXXXX"/>`
+		`<setting class_type="String" description="" name="password" value="ZZZZZZZZZZZZZ"/>`
+		`<setting class_type="String" description="" name="number_source" value="sip_to_user"/>`
+	`</gateway_settings>`
+	`<gateway_parameters count="12">`
+		`<parameter class_type="String" description="" name="auth-username" value="YYYYYYYYYYYYY"/>`
+		`<parameter class_type="String" description="" name="proxy" value="reg.sip-trunk.telekom.de"/>`
+		`<parameter class_type="String" description="" name="expire-seconds" value="900"/>`
+		`<parameter class_type="String" description="" name="caller-id-in-from" value="true"/>`
+		`<parameter class_type="String" description="" name="register" value="true"/>`
+		`<parameter class_type="String" description="" name="profile" value="gemeinschaft"/>`
+		`<parameter class_type="String" description="" name="realm" value="sip-trunk.telekom.de"/>`
+		`<parameter class_type="String" description="" name="from-domain" value="sip-trunk.telekom.de"/>`
+		`<parameter class_type="String" description="" name="from-user" value="XXXXXXXXXXXXX"/>`
+		`<parameter class_type="String" description="" name="extension" value=""/>`
+		`<parameter class_type="String" description="" name="to-user" value="XXXXXXXXXXXXX"/>`
+		`<parameter class_type="String" description="" name="register-transport" value="tcp"/>`
+	`</gateway_parameters>`
+	`<call_routes count="1">`
+		`<call_route name="default" position="1" routing_table="outbound">`
+			`<route_elements count="3">`
+				`<route_element action="set" mandatory="false" pattern="" position="1" replacement="wwwwwwwwwwwww" var_in="caller_id_number" var_out="caller_id_number"/>`
+				`<route_element action="match" mandatory="false" pattern="^%+49(%d+)$" position="2" replacement="0%1" var_in="destination_number" var_out="destination_number"/>`
+				`<route_element action="set" mandatory="false" pattern="" position="3" replacement="wwwwwwwwwwwww" var_in="caller_id_name" var_out="caller_id_name"/>`
+			`</route_elements>`
+		`</call_route>`
+	`</call_routes>`
 `</gateway>`
 * wwwwwwwww = Telefonnummer inkl Vorwahl (ohne +49)
 * XXXXXXXXX = Telefonnummer inkl Vorwahl (mit +49)
